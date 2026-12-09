@@ -81,6 +81,8 @@
   };
   var OVERSEAS_RE = /(韩国|朝鲜|日本|新加坡|泰国|马来西亚|印度尼西亚|越南|印度|菲律宾|柬埔寨|缅甸|老挝|蒙古|巴基斯坦|孟加拉|斯里兰卡|尼泊尔|美国|加拿大|墨西哥|巴西|阿根廷|智利|秘鲁|英国|法国|德国|意大利|西班牙|荷兰|比利时|瑞士|瑞典|挪威|丹麦|芬兰|波兰|奥地利|希腊|葡萄牙|俄罗斯|土耳其|以色列|沙特|阿联酋|卡塔尔|埃及|南非|澳大利亚|新西兰|境外|海外|国外|香港|澳门)/;
 
+  var PROVINCE_RE = /(河北|山西|辽宁|吉林|黑龙江|江苏|浙江|安徽|福建|江西|山东|河南|湖北|湖南|广东|海南|四川|贵州|云南|陕西|甘肃|青海|内蒙古|广西|西藏|宁夏|新疆|台湾)/;
+
   function regionOf(place) {
     var text = (place || '').trim();
     if (!text) return '待定';
@@ -91,11 +93,29 @@
     if (text.indexOf('上海') !== -1) return '上海';
     if (text.indexOf('天津') !== -1) return '天津';
     if (text.indexOf('重庆') !== -1) return '重庆';
+    var province = text.match(PROVINCE_RE);
+    if (province) return province[1];
     var cities = Object.keys(CITY_REGION);
     for (var i = 0; i < cities.length; i += 1) {
       if (text.indexOf(cities[i]) !== -1) return CITY_REGION[cities[i]];
     }
     return '待定';
+  }
+
+  /* 卡片上只显示城市；完整地址留给地区判断 */
+  function cityLabel(place) {
+    var text = (place || '').trim();
+    if (!text) return '地点待定';
+    if (text.indexOf('线上') !== -1) return '线上';
+    var overseas = text.match(OVERSEAS_RE);
+    if (overseas) return overseas[0];
+    var city = text.match(/([\u4e00-\u9fff]{2,8}?)市/);
+    if (city) return city[1];
+    if (text.indexOf('北京') !== -1) return '北京';
+    if (text.indexOf('上海') !== -1) return '上海';
+    if (text.indexOf('天津') !== -1) return '天津';
+    if (text.indexOf('重庆') !== -1) return '重庆';
+    return text.length > 6 ? text.slice(0, 6) : text;
   }
 
   /* —— 价格分档：代表价 = 学生价优先；无学生价用非会员 / 普通代表价。会员、早鸟、随行价不参与归类 —— */
@@ -150,7 +170,7 @@
       dateText: dateEl ? dateEl.textContent.trim() : '',
       place: facts['详细地址'] || '',
       placeShort: placeShort,
-      region: regionOf(placeShort),
+      region: regionOf(facts['详细地址'] || placeShort),
       host: facts['主办'] || '',
       level: facts['会议等级'] || '',
       minCost: representativeCost(facts['费用']),
