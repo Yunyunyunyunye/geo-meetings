@@ -22,7 +22,7 @@
         <button type="button" class="view-btn" data-view="schedule" aria-pressed="false">日程</button>
       </div>
       <button type="button" class="search-toggle" id="search-toggle" aria-expanded="false" aria-controls="search-row">搜索</button>
-      <span class="header-today" id="today-date">2026年12月5日</span>
+      <span class="header-today" id="today-date">2026年12月9日</span>
     </div>
   </div>
   <div class="wrap header-intro">
@@ -30,7 +30,7 @@
       <h1>地学会讯<span class="title-dot">。</span></h1>
       <p class="site-desc">从地层深处，到学术现场。<br><span>汇集各学会会议信息，让下一次相见有据可循。</span></p>
     </div>
-    <p class="source-note"><span>52 场会议</span><span>信息来自各学会官网</span><span>缺项不补</span></p>
+    <p class="source-note"><span>35 场会议</span><span>信息来自各学会官网</span><span>缺项不补</span></p>
   </div>
 </header>
 <div class="filter-dock" id="filters">
@@ -97,8 +97,8 @@
           <label for="f-time">时间</label>
           <select id="f-time">
             <option value="">全部时间</option>
-            <option value="nov">本月（2026年11月）</option>
-            <option value="dec">下月（2026年12月）</option>
+            <option value="dec">本月（2026年12月）</option>
+            <option value="y2027">2027年及以后</option>
             <option value="y2027">2027年及以后</option>
             <option value="tbd">日期待定</option>
           </select>
@@ -134,1075 +134,437 @@
   </div>
 </div>
 <main class="wrap meetings" id="meetings">
-  <section class="group" id="group-ongoing" aria-labelledby="t-ongoing">
+    <section class="group" id="group-ongoing" aria-labelledby="t-ongoing" hidden>
     <div class="group-heading"><h2 class="group-title" id="t-ongoing">进行中</h2><span class="group-count"><span class="n">0</span> 场</span></div>
   </section>
   <section class="group" id="group-upcoming" aria-labelledby="t-upcoming">
-    <div class="group-heading"><h2 class="group-title" id="t-upcoming">即将召开</h2><span class="group-count"><span class="n">28</span> 场</span></div>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国地质学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">2026年国际纳米地球科学大会暨第四届中国纳米地球科学学术研讨会</h3>
-      <span class="card-row"><span class="card-place">武汉</span><span class="card-date">12-04 至 12-07</span></span>
-    </summary>
-          <div class="card-body">
-            <dl class="facts">
-              <div class="fact"><dt>报到与会期</dt><dd>报到 12-04；会期 12-04 至 12-07</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>武汉潮漫凯瑞国际酒店，东湖新技术开发区高新大道408号</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国地质学会</dd></div>
-              <div class="fact"><dt>承办</dt><dd>纳米地质专委会、中国地质大学（武汉）等</dd></div>
-              <div class="fact"><dt>专题</dt><dd>10 个专题：纳米颗粒与地球系统、纳米矿物岩石、纳米构造、纳米地球化学、纳米油气、纳米能源、纳米矿物材料、纳米环境与灾害、纳米地学与双碳、研究方法</dd></div>
-              <div class="fact"><dt>报告形式</dt><dd>大会报告、专题报告、展板</dd></div>
-              <div class="fact"><dt>费用</dt><dd>11月25日前：会员 2000 / 非会员 2200 / 学生 1100；11月25日后：会员 2400 / 非会员 2600 / 学生 1300；含会议餐，住宿自理</dd></div>
-              <div class="fact"><dt>时间节点</dt><dd>摘要截止 11-15；录用通知 11-20</dd></div>
-              <div class="fact"><dt>通知轮次</dt><dd>二号通知</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办单位属于中国科协主管的国家一级学会或其分支机构</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.geosociety.org.cn/?v1=v14&amp;v4=v21&amp;v2=6adb39652d357&amp;v3=v41" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
-            </dl>
-          </div>
-        </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国地理学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">教育部地理科学类教指委、学会地理教育工作委员会2026年联合年会</h3>
-      <span class="card-row"><span class="card-place">重庆</span><span class="card-date">12-04 至 12-06</span></span>
-    </summary>
-          <div class="card-body">
-            <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国地理学会</dd></div>
-              <div class="fact"><dt>报到与会期</dt><dd>报到 12-04；会期 12-05；12-06 离会</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>西南大学北碚校区桂园宾馆，重庆市北碚区天生路2号</dd></div>
-              <div class="fact"><dt>主办</dt><dd>教育部地理科学类教指委、中国地理学会地理教育工作委员会</dd></div>
-              <div class="fact"><dt>承办</dt><dd>西南大学</dd></div>
-              <div class="fact"><dt>议题</dt><dd>一流专业、AI赋能地理教学、拔尖人才、地理实践、课程思政、虚拟教研室、期刊编辑</dd></div>
-              <div class="fact"><dt>费用</dt><dd>普通 1500 元 / 中国地理学会会员 1200 元；含会间餐，住宿自理</dd></div>
-              <div class="fact"><dt>时间节点</dt><dd>注册截止 11-25；摘要截止 11-15</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办单位属于中国科协主管的国家一级学会或其分支机构</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="http://www.gsc.org.cn/gsc/xueshuDetail.html?id=54&amp;contentId=2548" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
-            </dl>
-          </div>
-        </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国地震学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">地震灾害链专委会2026年第六届学术年会</h3>
-      <span class="card-row"><span class="card-place">成都</span><span class="card-date">12-04 至 12-07</span></span>
-    </summary>
-          <div class="card-body">
-            <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国地震学会</dd></div>
-              <div class="fact"><dt>报到与会期</dt><dd>报到 12-04；会议 12-05 至 12-06；12-07 疏散</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>成都理工大学，成华区二仙桥东三路1号</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国地震学会地震灾害链专委会</dd></div>
-              <div class="fact"><dt>承办</dt><dd>成都理工大学、应急管理部国家自然灾害防治研究院</dd></div>
-              <div class="fact"><dt>费用</dt><dd>参会代表 2000 / 学生 800</dd></div>
-              <div class="fact"><dt>其他活动</dt><dd>研究生创新论坛</dd></div>
-              <div class="fact"><dt>时间节点</dt><dd>口头报告注册截止 12-01</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办单位属于中国科协主管的国家一级学会或其分支机构</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.ssoc.org.cn/Detail1.html?id=10&amp;contentId=638" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
-            </dl>
-          </div>
-        </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国土壤学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">土壤肥力与肥料专委会2026年度学术交流会</h3>
-      <span class="card-row"><span class="card-place">宁波</span><span class="card-date">12-04 至 12-07</span></span>
-    </summary>
-          <div class="card-body">
-            <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国土壤学会</dd></div>
-              <div class="fact"><dt>报到与会期</dt><dd>报到 12-04；会议 12-05 至 12-06；12-07 离会</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>宁波阳光豪生大酒店，海曙区中山西路1288号</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国土壤学会土壤肥力与肥料专委会、中国农科院资划所</dd></div>
-              <div class="fact"><dt>专题</dt><dd>土壤碳氮循环、土壤肥力演变、健康土壤培育、退化土壤改良</dd></div>
-              <div class="fact"><dt>报告形式</dt><dd>大会报告、专题报告、研究生报告和墙报</dd></div>
-              <div class="fact"><dt>费用</dt><dd>一般代表 2000 / 会员 1800 / 学生 1600 / 学生会员 1400</dd></div>
-              <div class="fact"><dt>时间节点</dt><dd>论文截止 11-15；注册截止 11-20</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办单位属于中国科协主管的国家一级学会或其分支机构</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.csss.org.cn/news/exchange/1338" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
-            </dl>
-          </div>
-        </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国有色金属学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">第六届全国循环经济与减污降碳大会</h3>
-      <span class="card-row"><span class="card-place">北京</span><span class="card-date">12-04 至 12-06</span></span>
-    </summary>
-          <div class="card-body">
-            <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国有色金属学会</dd></div>
-              <div class="fact"><dt>会期</dt><dd>2026-12-04 至 12-06</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>北京友谊宾馆</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国有色金属学会等</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办单位属于中国科协主管的国家一级学会或其分支机构</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="http://www.nfsoc.org.cn/" target="_blank" rel="noopener">学会官网</a></dd></div>
-            </dl>
-          </div>
-        </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国生态学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">第二届全国生态系统观测研究科学大会</h3>
-      <span class="card-row"><span class="card-place">北京</span><span class="card-date">12-04 至 12-06</span></span>
-    </summary>
-          <div class="card-body">
-            <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国生态学会</dd></div>
-              <div class="fact"><dt>报到与会期</dt><dd>12-04 下午报到；会期 12-05 至 12-06</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>北京国家会议中心二期，朝阳区天辰东路7号</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国生态系统研究网络</dd></div>
-              <div class="fact"><dt>费用</dt><dd>2000 / 学生 1600</dd></div>
-              <div class="fact"><dt>时间节点</dt><dd>摘要截止 11-15；注册截止 11-25</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>待核</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>通知载明的主办单位是中国生态系统研究网络，不是中国生态学会或其专委会，等级不能按国家一级学会认定</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="http://www.esc.org.cn/detail.html?contentId=3113&amp;id=43" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
-            </dl>
-          </div>
-        </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国灾害防御协会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">“人工智能+防灾减灾”学术交流会</h3>
-      <span class="card-row"><span class="card-place">北京</span><span class="card-date">12-04 至 12-06</span></span>
-    </summary>
-          <div class="card-body">
-            <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国灾害防御协会</dd></div>
-              <div class="fact"><dt>会期</dt><dd>2026-12-04 至 12-06</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>北京京仪大酒店</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国灾害防御协会</dd></div>
-              <div class="fact"><dt>费用</dt><dd>11月30日前 1600 元；其后 1800 元</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>省部级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办方为中国灾害防御协会，协会官网载明行业管理部门为应急管理部，按部委主管的国家一级协会认定为省部级</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="http://www.zaihai.cn/html/gongzuodongtai/tongzhigonggao/20261123/6b03985b8d66a96417d89175.html" target="_blank" rel="noopener">协会官网通知页</a></dd></div>
-            </dl>
-          </div>
-        </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国地质学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">2026年全国铀矿地质会议</h3>
-      <span class="card-row"><span class="card-place">成都</span><span class="card-date">12-05 至 12-07</span></span>
-    </summary>
-          <div class="card-body">
-            <dl class="facts">
-              <div class="fact"><dt>报到与会期</dt><dd>报到 12-04；会期 12-05 至 12-07；12-07 会后考察</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>成都怡心湖日航酒店，成都市双流区怡航横四街21号</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国地质学会</dd></div>
-              <div class="fact"><dt>承办</dt><dd>核地质专委会、中国核学会铀矿地质分会等</dd></div>
-              <div class="fact"><dt>专题</dt><dd>3 个专题：砂岩型铀矿；花岗岩型、火山岩型、碳硅泥岩型；勘查技术与先进测试方法</dd></div>
-              <div class="fact"><dt>报告形式</dt><dd>仅口头报告</dd></div>
-              <div class="fact"><dt>费用</dt><dd>11月25日前：会员 1800 / 非会员 2000 / 学生 1000；11月25日后：会员 2000 / 非会员 2200 / 学生 1100；含餐，住宿自理；会后考察 400 元，现场交</dd></div>
-              <div class="fact"><dt>时间节点</dt><dd>收稿和优惠截止均为 11-25</dd></div>
-              <div class="fact"><dt>通知轮次</dt><dd>二号通知</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办单位属于中国科协主管的国家一级学会或其分支机构</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.geosociety.org.cn/?v1=v14&amp;v4=v21&amp;v2=6aeae67f0b987&amp;v3=v41" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
-            </dl>
-          </div>
-        </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国土壤学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">科普工作委员会2026年会暨石狮万物生土壤科普馆开馆志庆</h3>
-      <span class="card-row"><span class="card-place">石狮</span><span class="card-date">12-05 至 12-06</span></span>
-    </summary>
-          <div class="card-body">
-            <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国土壤学会</dd></div>
-              <div class="fact"><dt>报到与会期</dt><dd>报到 12-04；会议 12-05 至 12-06</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>福建石狮黄金海岸</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国土壤学会科普工作委员会</dd></div>
-              <div class="fact"><dt>时间节点</dt><dd>报名截止 11-15</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办单位属于中国科协主管的国家一级学会或其分支机构</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.csss.org.cn/news/exchange/1343" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
-            </dl>
-          </div>
-        </details>
-
-    <details class="card">
-          <summary>
+    <div class="group-heading"><h2 class="group-title" id="t-upcoming">即将召开</h2><span class="group-count"><span class="n">29</span> 场</span></div>
+    <details class="card" data-id="m07">
+      <summary>
       <span class="card-topline"><span class="topline-left"><span class="society">中国气象学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
       <h3 class="card-name">2026年气候预测与气候应用技术交流会</h3>
-      <span class="card-row"><span class="card-place">北海</span><span class="card-date">12-06 至 12-09</span></span>
+      <span class="card-row"><span class="card-place">西壮族自</span><span class="card-date">12-06 至 12-09</span></span>
     </summary>
           <div class="card-body">
             <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国气象学会</dd></div>
-              <div class="fact"><dt>会期</dt><dd>2026-12-06 至 12-09</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>广西北海</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国气象学会</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办单位属于中国科协主管的国家一级学会或其分支机构</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://climate2026.cms1924.org" target="_blank" rel="noopener">会议官网</a></dd></div>
+              <div class="fact"><dt>报到与会期</dt><dd>2026-12-06 至 2026-12-09</dd></div><div class="fact"><dt>详细地址</dt><dd>北海银滩皇冠假日酒店（广西北海市银海区银滩四号路8号）</dd></div><div class="fact"><dt>主办</dt><dd>中国气象学会、国家气候中心、中国气象局公共气象服务中心</dd></div><div class="fact"><dt>承办</dt><dd>中国气象学会气候学与气候资源专业委员会、能源气象专业委员会、气候变化与低碳发展专业委员会</dd></div><div class="fact"><dt>专题</dt><dd>气候异常机理分析和诊断；气候预测技术研发与应用（含人工智能）；2026年度气候预测业务总结；气候资源监测、评估和预测预估；气候影响评价与应用（含气候可行性论证）；气候变化影响与适应</dd></div><div class="fact"><dt>报告形式</dt><dd>特邀报告、口头报告、墙报交流</dd></div><div class="fact"><dt>费用</dt><dd>中国气象学会个人会员：2000元/人；非会员：2200元/人</dd></div><div class="fact"><dt>时间节点</dt><dd>房间预定 2026-12-02</dd></div><div class="fact"><dt>通知轮次</dt><dd>正式通知（中气会发〔2026〕142号，2026-11-24发布）</dd></div><div class="fact"><dt>会议等级</dt><dd>国家级</dd></div><div class="fact"><dt>认定依据</dt><dd>共同主办方中国气象学会系中国科协主管的国家一级学会，会议由其主办即按国家级认定。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.cms1924.org/xuehui-station/noticeDetail.html?id=7842" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
             </dl>
           </div>
         </details>
-
-    <details class="card">
-          <summary>
+    <details class="card" data-id="m30">
+      <summary>
       <span class="card-topline"><span class="topline-left"><span class="society">中国遥感应用协会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
       <h3 class="card-name">第五届空间信息技术应用大会</h3>
-      <span class="card-row"><span class="card-place">长沙</span><span class="card-date">12-08 至 12-10</span></span>
+      <span class="card-row"><span class="card-place">湖南省长</span><span class="card-date">12-08 至 12-10</span></span>
     </summary>
           <div class="card-body">
             <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国遥感应用协会</dd></div>
-              <div class="fact"><dt>报到与会期</dt><dd>12-08 报到；会期 12-09 至 12-10</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>长沙湖南宾馆，营盘东路193号</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国遥感应用协会、湖南省卫星应用协会</dd></div>
-              <div class="fact"><dt>费用</dt><dd>不收费</dd></div>
-              <div class="fact"><dt>时间节点</dt><dd>回执截止 11-30</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>省部级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办单位为部委主管的全国性协会</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.carsa.org.cn/site/content/1429.html" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
+              <div class="fact"><dt>报到与会期</dt><dd>2026-12-08 至 2026-12-10</dd></div><div class="fact"><dt>详细地址</dt><dd>湖南宾馆（长沙市营盘东路193号）</dd></div><div class="fact"><dt>主办</dt><dd>中国遥感应用协会、湖南省卫星应用协会</dd></div><div class="fact"><dt>承办</dt><dd>支持单位：中国资源卫星应用中心、中南大学、湖南大学、湖南师范大学、湖南工业大学、二十一世纪空间技术应用股份有限公司等；承办：湖南红星国际展览有限公司、中国遥感应用协会亚热带遥感分会、长沙市天心阁大数据研究院等</dd></div><div class="fact"><dt>专题</dt><dd>时空智能 普惠应用</dd></div><div class="fact"><dt>报告形式</dt><dd>开幕式和主题交流、专题交流（数字孪生水利体系建设、电力卫星资源应用体系建设、智慧农林与生态遥感监测、智慧遥感赋能教育、低空空间信息与智能制造产业集群建设等）、大会展示</dd></div><div class="fact"><dt>费用</dt><dd>大会不收取任何费用</dd></div><div class="fact"><dt>时间节点</dt><dd>参会回执提交（二维码报名或邮箱） 2026-11-30</dd></div><div class="fact"><dt>通知轮次</dt><dd>第二轮通知（中遥发〔2026〕397号，落款2026-11-20；第一轮2026-06-24发布）</dd></div><div class="fact"><dt>会议等级</dt><dd>待核</dd></div><div class="fact"><dt>认定依据</dt><dd>第一主办方中国遥感应用协会的主管单位通知未写明，按规则不猜测，标待核。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.carsa.org.cn/site/content/1429.html" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
             </dl>
           </div>
         </details>
-
-    <details class="card">
-          <summary>
+    <details class="card" data-id="m06">
+      <summary>
       <span class="card-topline"><span class="topline-left"><span class="society">中国气象学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
       <h3 class="card-name">第十四届海洋气象研讨会暨中国气象局广州热带海洋气象研究所建所50周年学术研讨会</h3>
-      <span class="card-row"><span class="card-place">广东</span><span class="card-date">12-08 至 12-11</span></span>
+      <span class="card-row"><span class="card-place">广东省茂</span><span class="card-date">12-08 至 12-11</span></span>
     </summary>
           <div class="card-body">
             <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国气象学会</dd></div>
-              <div class="fact"><dt>会期</dt><dd>2026-12-08 至 12-11</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>广东</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国气象学会</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办单位属于中国科协主管的国家一级学会或其分支机构</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://om2026.cms1924.org" target="_blank" rel="noopener">会议官网</a></dd></div>
+              <div class="fact"><dt>报到与会期</dt><dd>2026-12-08 至 2026-12-11</dd></div><div class="fact"><dt>详细地址</dt><dd>茂名花园酒店（广东茂名茂南区迎宾一路42号）</dd></div><div class="fact"><dt>主办</dt><dd>中国气象学会、中国气象局广州热带海洋气象研究所、青岛海洋气象研究院、大连市气象学会</dd></div><div class="fact"><dt>承办</dt><dd>中国气象学会热带与海洋气象学专业委员会、茂名市气象学会</dd></div><div class="fact"><dt>专题</dt><dd>海洋气象观测、机理与预报；海岸带暴雨：观测、机理与预测；热带区域地球系统模式的研发与应用；海洋灾害性天气与人工智能技术；海洋气象服务与远洋航行技术</dd></div><div class="fact"><dt>报告形式</dt><dd>特邀报告、口头报告、墙报交流</dd></div><div class="fact"><dt>费用</dt><dd>中国气象学会个人会员：1800元/人；非会员：2000元/人</dd></div><div class="fact"><dt>时间节点</dt><dd>房间预定 2026-12-07</dd></div><div class="fact"><dt>通知轮次</dt><dd>正式通知（中气会发〔2026〕144号，2026-11-30发布）</dd></div><div class="fact"><dt>会议等级</dt><dd>国家级</dd></div><div class="fact"><dt>认定依据</dt><dd>主办方中国气象学会系中国科协主管的国家一级学会，按认定表其主办的研讨会为国家级。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.cms1924.org/xuehui-station/noticeDetail.html?id=7851" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
             </dl>
           </div>
         </details>
-
-    <details class="card">
-          <summary>
+    <details class="card" data-id="m17">
+      <summary>
+      <span class="card-topline"><span class="topline-left"><span class="society">中国环境科学学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
+      <h3 class="card-name">联合国水大会边会（2026年联合国水大会）</h3>
+      <span class="card-row"><span class="card-place">线上边会（大会地</span><span class="card-date">12-08 至 12-10</span></span>
+    </summary>
+          <div class="card-body">
+            <dl class="facts">
+              <div class="fact"><dt>报到与会期</dt><dd>2026-12-08 至 2026-12-10</dd></div><div class="fact"><dt>详细地址</dt><dd>阿联酋阿布扎比国家会展中心（边会为线上）</dd></div><div class="fact"><dt>主办</dt><dd>中国环境科学学会联合国际国内机构主办（联合国秘书处遴选列入边会日程）</dd></div><div class="fact"><dt>承办</dt><dd>中国环境科学学会水环境分会、Environmental Science and Ecotechnology（ESE）期刊</dd></div><div class="fact"><dt>专题</dt><dd>气候变化下河、湖水生态风险防控与应急处置（极端洪、枯水生态风险防控与应急处置；碳达峰目标实现路径；水华防控与应急处置）</dd></div><div class="fact"><dt>报告形式</dt><dd>线上边会（报告交流）</dd></div><div class="fact"><dt>通知轮次</dt><dd>预通知（2026-11-24发布）</dd></div><div class="fact"><dt>会议等级</dt><dd>国家级</dd></div><div class="fact"><dt>认定依据</dt><dd>主办方中国环境科学学会系中国科协主管的国家一级学会，其联合国际国内机构主办的边会按国家级认定。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.chinacses.org/site/content/6620.html" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
+            </dl>
+          </div>
+        </details>
+    <details class="card" data-id="m21">
+      <summary>
       <span class="card-topline"><span class="topline-left"><span class="society">中国空间科学学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">首届空间科学大数据与人工智能学术研讨会</h3>
-      <span class="card-row"><span class="card-place">深圳</span><span class="card-date">12-09 至 12-11</span></span>
+      <h3 class="card-name">首届空间科学大数据与人工智能学术研讨会（2026）</h3>
+      <span class="card-row"><span class="card-place">广东省深</span><span class="card-date">12-09 至 12-11</span></span>
     </summary>
           <div class="card-body">
             <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国空间科学学会</dd></div>
-              <div class="fact"><dt>会期</dt><dd>2026-12-09 至 12-11</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>广东深圳</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国空间科学学会空间科学大数据专委会</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办单位属于中国科协主管的国家一级学会或其分支机构</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.cssr.org.cn/a1411.html" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
+              <div class="fact"><dt>报到与会期</dt><dd>2026-12-09 至 2026-12-11</dd></div><div class="fact"><dt>详细地址</dt><dd>深圳阳光酒店（深圳市罗湖区嘉宾路2001号）</dd></div><div class="fact"><dt>主办</dt><dd>中国空间科学学会空间科学大数据专业委员会（主办）</dd></div><div class="fact"><dt>承办</dt><dd>哈尔滨工业大学（深圳）、国家空间科学数据中心（承办）</dd></div><div class="fact"><dt>专题</dt><dd>空间科学大数据与人工智能交叉领域；AI和大数据空间环境智能预报；空间天文数据智能管理；载人航天数据治理；月球与行星科学；空间地球科学大数据；数据特征工程；大模型与智能体；高质量科学数据库；新型范式驱动研究设施；数据治理与安全；科学数据出版与开放科学等12个分会</dd></div><div class="fact"><dt>报告形式</dt><dd>线下；大会报告、分会报告、会议墙报</dd></div><div class="fact"><dt>费用</dt><dd>中国空间科学学会会员-早鸟注册（2026年11月20日前缴费）：1600元/人；中国空间科学学会会员-标准注册（2026年11月20日后缴费）：1800元/人；非中国空间科学学会会员-早鸟注册（2026年11月20日前缴费）：1800元/人；非中国空间科学学会会员-标准注册（2026年11月20日后缴费）：2000元/人；学生-早鸟注册（2026年11月20日前缴费）：1000元/人；学生-标准注册（2026年11月20日后缴费）：1200元/人</dd></div><div class="fact"><dt>时间节点</dt><dd>报告摘要提交截止 2026-11-25；会议墙报上传截止 2026-12-01；早鸟注册缴费截止 2026-11-20</dd></div><div class="fact"><dt>通知轮次</dt><dd>第二轮通知（2026-10-23发布）</dd></div><div class="fact"><dt>会议等级</dt><dd>国家级</dd></div><div class="fact"><dt>认定依据</dt><dd>主办为中国空间科学学会空间科学大数据专业委员会，中国空间科学学会是国家一级学会，专委会随学会定为国家级。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.cssr.org.cn/a1411.html" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
             </dl>
           </div>
         </details>
-
-    <details class="card">
-          <summary>
+    <details class="card" data-id="m19">
+      <summary>
       <span class="card-topline"><span class="topline-left"><span class="society">中国有色金属学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
       <h3 class="card-name">2026矿业前沿与信息化智能化科技年会</h3>
-      <span class="card-row"><span class="card-place">萍乡</span><span class="card-date">12-10 至 12-13</span></span>
+      <span class="card-row"><span class="card-place">江西省萍</span><span class="card-date">12-10 至 12-13</span></span>
     </summary>
           <div class="card-body">
             <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国有色金属学会</dd></div>
-              <div class="fact"><dt>会期</dt><dd>2026-12-10 至 12-13</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>江西萍乡</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国有色金属学会</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办单位属于中国科协主管的国家一级学会或其分支机构</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="http://www.nfsoc.org.cn/" target="_blank" rel="noopener">学会官网</a></dd></div>
+              <div class="fact"><dt>报到与会期</dt><dd>2026-12-10 至 2026-12-13</dd></div><div class="fact"><dt>详细地址</dt><dd>江西省萍乡市梅园国际大酒店</dd></div><div class="fact"><dt>主办</dt><dd>中国有色金属学会、长沙迪迈科技股份有限公司、金诚信矿业管理股份有限公司、江西鑫通机械制造有限公司（联合主办）</dd></div><div class="fact"><dt>承办</dt><dd>中国有色金属学会矿山信息化智能化专业委员会（承办）</dd></div><div class="fact"><dt>专题</dt><dd>AI赋能·装备协同·智启矿山新生态；矿山信息基础、数据治理与综合管控；智能地质保障、开采设计与生产计划；露天矿山智能采剥、运输与排土作业；地下矿山智能掘进、采矿、提运与充填；智能辅助生产、安全监控与应急保障</dd></div><div class="fact"><dt>报告形式</dt><dd>线下；大会开幕式、特邀报告、分论坛主题报告、矿山智能装备制造技术实地观摩与研讨</dd></div><div class="fact"><dt>费用</dt><dd>普通代表-2026年11月20日（含20日）前注册并缴费：¥2000；普通代表-2026年11月21日（含21日）后注册并缴费：¥2500；学生代表（凭学生证）-2026年11月20日（含20日）前注册并缴费：¥1000；学生代表（凭学生证）-2026年11月21日（含21日）后注册并缴费：¥1500</dd></div><div class="fact"><dt>时间节点</dt><dd>大会主题报告征集（题目和摘要） 2026-11-25；优惠注册缴费截止 2026-11-20</dd></div><div class="fact"><dt>通知轮次</dt><dd>第三轮通知（2026-11-20发布）</dd></div><div class="fact"><dt>会议等级</dt><dd>待核</dd></div><div class="fact"><dt>认定依据</dt><dd>通知写中国有色金属学会联合主办，但通知没有写明该学会的业务主管单位，证据不足，标待核。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="http://www.nfsoc.org.cn/page?id=8607&amp;names=通知公告&amp;logn=A" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
             </dl>
           </div>
         </details>
-
-    <details class="card">
-          <summary>
+    <details class="card" data-id="m33">
+      <summary>
       <span class="card-topline"><span class="topline-left"><span class="society">中国灾害防御协会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
       <h3 class="card-name">第六届灾害治理与风险保障论坛</h3>
-      <span class="card-row"><span class="card-place">南宁</span><span class="card-date">12-10 至 12-11</span></span>
+      <span class="card-row"><span class="card-place">广西南宁</span><span class="card-date">12-10 至 12-11</span></span>
     </summary>
           <div class="card-body">
             <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国灾害防御协会</dd></div>
-              <div class="fact"><dt>报到与会期</dt><dd>报到 12-09；会期 12-10 至 12-11</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>广西南宁会展豪生大酒店</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国灾害防御协会</dd></div>
-              <div class="fact"><dt>费用</dt><dd>免报名费和会务费</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>省部级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办方为中国灾害防御协会，协会官网载明行业管理部门为应急管理部，按部委主管的国家一级协会认定为省部级</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="http://www.zaihai.cn/html/gongzuodongtai/tongzhigonggao/20261126/6b078c90ec487d6cf155d986.html" target="_blank" rel="noopener">协会官网通知页</a></dd></div>
+              <div class="fact"><dt>报到与会期</dt><dd>2026-12-10 至 2026-12-11</dd></div><div class="fact"><dt>详细地址</dt><dd>广西南宁会展豪生大酒店（南宁市青秀区津头街道竹溪大道98号）</dd></div><div class="fact"><dt>主办</dt><dd>中国灾害防御协会、中央财经大学、中国人民财产保险股份有限公司、中国再保险（集团）股份有限公司</dd></div><div class="fact"><dt>承办</dt><dd>联合主办：中国农业再保险股份有限公司、中国平安财产保险股份有限公司、中国太平洋财产保险股份有限公司、中国人寿财产保险股份有限公司、中华联合财产保险股份有限公司、阳光财产保险股份有限公司、安诚财产保险股份有限公司；承办：中国灾害防御协会灾害保险与风险减量分会、中央财经大学保险学院/中国精算研究院、中国人民财产保险股份有限公司广西壮族自治区分公司、中华联合财产保险股份有限公司广西分公司</dd></div><div class="fact"><dt>专题</dt><dd>健全灾害保险保障体系，提高防灾减灾救灾能力；聚焦巨灾保险保障、安全生产风险防控、安责险服务、农业保险大灾应对、风险减量服务</dd></div><div class="fact"><dt>报告形式</dt><dd>开幕式、主旨演讲、主题论坛（安责险与事故预防服务体系、灾害保险保障体系与巨灾保险、农业保险大灾应对与风险减量服务体系）、行业研究报告发布、展示专区</dd></div><div class="fact"><dt>费用</dt><dd>免收报名费、会务费</dd></div><div class="fact"><dt>通知轮次</dt><dd>第一号通知（落款2026-11-23）</dd></div><div class="fact"><dt>会议等级</dt><dd>待核</dd></div><div class="fact"><dt>认定依据</dt><dd>第一主办方中国灾害防御协会的主管单位通知未写明，按规则标待核。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="http://www.zaihai.cn/html/gongzuodongtai/tongzhigonggao/20261126/6b078c90ec487d6cf155d986.html" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
             </dl>
           </div>
         </details>
-
-    <details class="card">
-          <summary>
+    <details class="card" data-id="m26">
+      <summary>
       <span class="card-topline"><span class="topline-left"><span class="society">中国林学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
       <h3 class="card-name">第五届林木基因组与现代种业学术研讨会</h3>
-      <span class="card-row"><span class="card-place">地点待定</span><span class="card-date">12-11（一天）</span></span>
+      <span class="card-row"><span class="card-place">湖北省武</span><span class="card-date">12-11 至 12-14</span></span>
     </summary>
           <div class="card-body">
             <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国林学会</dd></div>
-              <div class="fact"><dt>会期</dt><dd>2026-12-11，为期一天</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国林学会</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办单位属于中国科协主管的国家一级学会或其分支机构</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://meeting.csf.org.cn/Special/Index/index/meetingid/155.do" target="_blank" rel="noopener">学会会议系统</a></dd></div>
+              <div class="fact"><dt>报到与会期</dt><dd>2026-12-11 至 2026-12-14</dd></div><div class="fact"><dt>详细地址</dt><dd>华中农业大学国际学术交流中心（武汉市洪山区南湖大道66号华中农业大学校内）</dd></div><div class="fact"><dt>主办</dt><dd>林木遗传育种全国重点实验室、中国林学会</dd></div><div class="fact"><dt>承办</dt><dd>承办：华中农业大学园艺林学学院、中国林学会林木遗传育种分会、湖北省林学会</dd></div><div class="fact"><dt>专题</dt><dd>基础研究推动林业种业创新</dd></div><div class="fact"><dt>报告形式</dt><dd>开幕式和特邀报告、专题报告、研究生报告、会议总结</dd></div><div class="fact"><dt>费用</dt><dd>一般代表1500元/人；学生代表900元/人</dd></div><div class="fact"><dt>时间节点</dt><dd>报名缴费 2026-11-30；报告题目和PPT提交 2026-11-30</dd></div><div class="fact"><dt>通知轮次</dt><dd>单轮通知（2026-10-26发布）</dd></div><div class="fact"><dt>会议等级</dt><dd>国家级</dd></div><div class="fact"><dt>认定依据</dt><dd>中国林学会为联合主办且属国家一级学会，会议定为国家级。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.csf.org.cn/zhListDetail.html?id=145&amp;contentId=60334" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
             </dl>
           </div>
         </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国气象学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">2026年冰雪经济气象技术研讨会</h3>
-      <span class="card-row"><span class="card-place">哈尔滨</span><span class="card-date">12-15 至 12-18</span></span>
-    </summary>
-          <div class="card-body">
-            <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国气象学会</dd></div>
-              <div class="fact"><dt>会期</dt><dd>2026-12-15 至 12-18</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>哈尔滨</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国气象学会</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办单位属于中国科协主管的国家一级学会或其分支机构</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://32489.cms1924.org" target="_blank" rel="noopener">会议官网</a></dd></div>
-            </dl>
-          </div>
-        </details>
-
-    <details class="card">
-          <summary>
+    <details class="card" data-id="m24">
+      <summary>
       <span class="card-topline"><span class="topline-left"><span class="society">中国林学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">第三届中西部地区林学会学术年会</h3>
-      <span class="card-row"><span class="card-place">宜昌</span><span class="card-date">12-16 至 12-19</span></span>
+      <h3 class="card-name">第三届中西部地区林学会学术年会暨湖泊湿地科学保护与产业创新发展学术研讨会</h3>
+      <span class="card-row"><span class="card-place">湖北省宜</span><span class="card-date">12-16 至 12-19</span></span>
     </summary>
           <div class="card-body">
             <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国林学会</dd></div>
-              <div class="fact"><dt>报到与会期</dt><dd>报到 12-16；17 日开幕式和报告；18 日现场交流；19 日返程</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>三峡工程大酒店，湖北省宜昌市夷陵区三峡坝区</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国林学会</dd></div>
-              <div class="fact"><dt>承办</dt><dd>湖北省林学会</dd></div>
-              <div class="fact"><dt>专题</dt><dd>湖泊湿地科学保护与产业创新发展</dd></div>
-              <div class="fact"><dt>费用</dt><dd>免注册费；统一安排食宿，交通和住宿自理</dd></div>
-              <div class="fact"><dt>时间节点</dt><dd>扫码报名和报告题目截止 2026-12-06</dd></div>
-              <div class="fact"><dt>通知轮次</dt><dd>报到通知，2026-12-01</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办方为中国林学会，该学会为中国科协主管的国家一级学会</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.csf.org.cn/zhListDetail.html?id=145&amp;contentId=60360" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
+              <div class="fact"><dt>报到与会期</dt><dd>2026-12-16 至 2026-12-19</dd></div><div class="fact"><dt>详细地址</dt><dd>三峡工程大酒店（湖北省宜昌市夷陵区三峡坝区）</dd></div><div class="fact"><dt>主办</dt><dd>中国林学会</dd></div><div class="fact"><dt>承办</dt><dd>承办：湖北省林学会；协办：内蒙古、河南、广西、重庆、四川、贵州、云南、西藏、陕西、甘肃、青海、宁夏、新疆等省（区、市）林学会</dd></div><div class="fact"><dt>专题</dt><dd>湖泊湿地科学保护与产业创新发展</dd></div><div class="fact"><dt>报告形式</dt><dd>开幕式、特邀报告会、专题报告会、现场学习交流</dd></div><div class="fact"><dt>费用</dt><dd>会议免收注册费</dd></div><div class="fact"><dt>时间节点</dt><dd>报名（微信扫码） 2026-12-06；学术报告题目和专家简介提交 2026-12-06</dd></div><div class="fact"><dt>通知轮次</dt><dd>报到通知（第二轮；第一轮通知中林会学字〔2026〕117号于2026-11-10发布）</dd></div><div class="fact"><dt>会议等级</dt><dd>国家级</dd></div><div class="fact"><dt>认定依据</dt><dd>主办为中国林学会本会，属中国科协主管的国家一级学会，会议定为国家级。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.csf.org.cn/zhListDetail.html?id=145&amp;contentId=60373" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
             </dl>
           </div>
         </details>
-
-    <details class="card">
-          <summary>
+    <details class="card" data-id="m00">
+      <summary>
       <span class="card-topline"><span class="topline-left"><span class="society">中国地质学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">第五届全国地学研究生论坛</h3>
-      <span class="card-row"><span class="card-place">南京</span><span class="card-date">12-19 至 12-20</span></span>
+      <h3 class="card-name">2026年第五届全国地学研究生论坛</h3>
+      <span class="card-row"><span class="card-place">江苏省南</span><span class="card-date">12-18 至 12-21</span></span>
     </summary>
           <div class="card-body">
             <dl class="facts">
-              <div class="fact"><dt>报到与会期</dt><dd>报到 12-18；交流 12-19 至 12-20；12-21 返程</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>南京丰大国际大酒店</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国地质学会</dd></div>
-              <div class="fact"><dt>承办</dt><dd>青年工作委员会、南京工业大学等</dd></div>
-              <div class="fact"><dt>参会对象</dt><dd>面向在读硕士和博士</dd></div>
-              <div class="fact"><dt>专题</dt><dd>18 个专题：基础地质与地球系统演化、矿床地球化学、第四纪地质、固体矿产勘查、油气与非常规能源、煤炭及煤系、地热、活动构造、综合地球物理、储层岩石物理、遥感测绘、城市工程地质安全、地质环境与岩土工程、冻土工程、地下水资源、地质灾害与韧性城市、海洋地质、行星地质学</dd></div>
-              <div class="fact"><dt>报告形式</dt><dd>汇报（原文未区分口头/展板）</dd></div>
-              <div class="fact"><dt>费用</dt><dd>学生 1000；非学生：会员 1400 / 非会员 1600；含餐，住宿自理</dd></div>
-              <div class="fact"><dt>时间节点</dt><dd>摘要截止 12-04；报名截止 12-08</dd></div>
-              <div class="fact"><dt>通知轮次</dt><dd>二号通知</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办单位属于中国科协主管的国家一级学会或其分支机构</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.geosociety.org.cn/?v1=v14&amp;v4=v21&amp;v2=6af38a6189ee8&amp;v3=v41" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
+              <div class="fact"><dt>报到与会期</dt><dd>2026-12-18 至 2026-12-21</dd></div><div class="fact"><dt>详细地址</dt><dd>南京丰大国际大酒店</dd></div><div class="fact"><dt>主办</dt><dd>中国地质学会</dd></div><div class="fact"><dt>承办</dt><dd>中国地质学会青年工作委员会、南京工业大学、中国矿物岩石地球化学学会青年工作委员会、江苏省地质学会、中国地质科学院研究生院、中国地质调查局南京地质调查中心</dd></div><div class="fact"><dt>专题</dt><dd>面向国家需求，争做地学先锋</dd></div><div class="fact"><dt>费用</dt><dd>学生代表：1000元/人；中国地质学会会员（非学生）：1400元/人；非会员（非学生）：1600元/人</dd></div><div class="fact"><dt>时间节点</dt><dd>论文摘要投稿 2026-12-04；网上注册报名 2026-12-08</dd></div><div class="fact"><dt>通知轮次</dt><dd>二号通知（2026-11-11发布）</dd></div><div class="fact"><dt>会议等级</dt><dd>国家级</dd></div><div class="fact"><dt>认定依据</dt><dd>主办方中国地质学会系中国科协主管的国家一级学会，按认定表其主办的论坛为国家级。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.geosociety.org.cn/?v1=v14&amp;v4=v21&amp;v2=6af38a6189ee8&amp;v3=v41" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
             </dl>
           </div>
         </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国生态学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">第六届全国生态工程学学术研讨会暨第十一届全国生态修复研究生学术大会</h3>
-      <span class="card-row"><span class="card-place">武汉</span><span class="card-date">12-24 至 12-26</span></span>
+    <details class="card" data-id="m23">
+      <summary>
+      <span class="card-topline"><span class="topline-left"><span class="society">中国林学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
+      <h3 class="card-name">中国林学会水土保持专业委员会年会暨“智绘绿水青山，慧聚绿富同兴”学术研讨会</h3>
+      <span class="card-row"><span class="card-place">山东省济</span><span class="card-date">12-18 至 12-20</span></span>
     </summary>
           <div class="card-body">
             <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国生态学会</dd></div>
-              <div class="fact"><dt>报到与会期</dt><dd>12-24 报到；会期 12-25 至 12-26</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>武汉华中科技大学</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国生态学会生态工程专业委员会</dd></div>
-              <div class="fact"><dt>费用</dt><dd>1600 / 学生 800；研究生大会报告学生免注册费</dd></div>
-              <div class="fact"><dt>时间节点</dt><dd>摘要截止 12-10</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办单位属于中国科协主管的国家一级学会或其分支机构</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.esc.org.cn/detail.html?contentId=3112&amp;id=43" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
+              <div class="fact"><dt>报到与会期</dt><dd>2026-12-18 至 2026-12-20</dd></div><div class="fact"><dt>详细地址</dt><dd>报到地点：汇源宾馆（山东省济南市市中区二环南路7631号）；会议地点：济南大学第一学术报告厅</dd></div><div class="fact"><dt>主办</dt><dd>中国林学会水土保持专业委员会</dd></div><div class="fact"><dt>承办</dt><dd>协办：中国水土保持学会风蚀防治专业委员会；承办：山东农业大学、润涵（山东）生态科技有限公司、济南大学、山东航空学院山东省黄河三角洲生态环境重点实验室、山东水土保持学会、济南水土保持学会、中国林学会组联部</dd></div><div class="fact"><dt>专题</dt><dd>智绘绿水青山，慧聚绿富同兴</dd></div><div class="fact"><dt>报告形式</dt><dd>开幕式、特邀报告、专家报告、学术交流</dd></div><div class="fact"><dt>费用</dt><dd>中国林学会会员600元/人；学生会员300元/人；非会员700元/人</dd></div><div class="fact"><dt>时间节点</dt><dd>报名（微信扫码） 2026-12-16；报告PPT发送至联系人邮箱 2026-12-17</dd></div><div class="fact"><dt>通知轮次</dt><dd>单轮通知（2026-12-02发布）</dd></div><div class="fact"><dt>会议等级</dt><dd>国家级</dd></div><div class="fact"><dt>认定依据</dt><dd>主办为中国林学会水土保持专业委员会，中国林学会是国家一级学会，专委会定为国家级。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.csf.org.cn/zhListDetail.html?id=145&amp;contentId=60378" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
             </dl>
           </div>
         </details>
-
-    <details class="card">
-          <summary>
+    <details class="card" data-id="m01">
+      <summary>
       <span class="card-topline"><span class="topline-left"><span class="society">中国地质学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">地质论评创刊90周年学术研讨会</h3>
+      <h3 class="card-name">《地质论评》创刊90周年学术研讨会暨第一届青年编委成立、第四届地质科技期刊专业委员会换届会议</h3>
       <span class="card-row"><span class="card-place">北京</span><span class="card-date">12-25 至 12-26</span></span>
     </summary>
           <div class="card-body">
             <dl class="facts">
-              <div class="fact"><dt>报到与会期</dt><dd>12-25 下午报到；会期 12-25 至 12-26</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>北京市海淀区中关村南大街36号湖北大厦</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国地质学会</dd></div>
-              <div class="fact"><dt>承办</dt><dd>期刊处、地质科技期刊专委会</dd></div>
-              <div class="fact"><dt>参会对象</dt><dd>编委、青年编委、专委会会员、期刊处成员、特约嘉宾、媒体记者</dd></div>
-              <div class="fact"><dt>报名与投稿</dt><dd>邀请制，不开放投稿</dd></div>
-              <div class="fact"><dt>费用</dt><dd>不收注册费；含会议餐，住宿自理</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办单位属于中国科协主管的国家一级学会或其分支机构</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.geosociety.org.cn/?v1=v14&amp;v4=v21&amp;v2=6afc2845ade48&amp;v3=v41" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
+              <div class="fact"><dt>报到与会期</dt><dd>2026-12-25 至 2026-12-26</dd></div><div class="fact"><dt>详细地址</dt><dd>北京市海淀区中关村南大街36号湖北大厦</dd></div><div class="fact"><dt>主办</dt><dd>中国地质学会</dd></div><div class="fact"><dt>承办</dt><dd>中国地质学会期刊处、中国地质学会地质科技期刊专业委员会</dd></div><div class="fact"><dt>费用</dt><dd>全体：邀请制，不收取注册费</dd></div><div class="fact"><dt>通知轮次</dt><dd>（地会字〔2026〕141号，2026-11-16印发）</dd></div><div class="fact"><dt>会议等级</dt><dd>国家级</dd></div><div class="fact"><dt>认定依据</dt><dd>主办方中国地质学会系中国科协主管的国家一级学会，按认定表其主办的研讨会为国家级。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.geosociety.org.cn/?v1=v14&amp;v4=v21&amp;v2=6afc2845ade48&amp;v3=v41" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
             </dl>
           </div>
         </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国化工学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">第六届工程热化学学术会议</h3>
-      <span class="card-row"><span class="card-place">厦门</span><span class="card-date">12-25 至 12-27</span></span>
+    <details class="card" data-id="m15">
+      <summary>
+      <span class="card-topline"><span class="topline-left"><span class="society">中国地震学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
+      <h3 class="card-name">中国地震学会环境地震学专业委员会成立大会暨首届学术研讨会</h3>
+      <span class="card-row"><span class="card-place">天津</span><span class="card-date">12-25 至 12-27</span></span>
     </summary>
           <div class="card-body">
             <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国化工学会</dd></div>
-              <div class="fact"><dt>会期</dt><dd>2026-12-25 至 12-27</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>厦门国际会议中心酒店，思明区环岛东路1697号</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国化工学会</dd></div>
-              <div class="fact"><dt>承办</dt><dd>厦门大学</dd></div>
-              <div class="fact"><dt>分会场</dt><dd>7 个分会场：热解、气化、热催化、热储能、冶金材料、无机非金属材料、AI与热化学</dd></div>
-              <div class="fact"><dt>费用</dt><dd>提前缴费：普通 2500 / 会员 2000 / 学生 1500</dd></div>
-              <div class="fact"><dt>时间节点</dt><dd>投稿截止 11-30</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办单位属于中国科协主管的国家一级学会或其分支机构</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.ciesc.cn/site/content/4968.html" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
+              <div class="fact"><dt>报到与会期</dt><dd>2026-12-25 至 2026-12-27</dd></div><div class="fact"><dt>详细地址</dt><dd>天津市</dd></div><div class="fact"><dt>主办</dt><dd>中国地震学会环境地震学专业委员会筹备组</dd></div><div class="fact"><dt>承办</dt><dd>天津大学地球系统科学学院</dd></div><div class="fact"><dt>专题</dt><dd>感知环境过程，揭示圈层耦合；环境地震学理论与多圈层耦合机制；新型观测网络与传感技术；岩石圈表层响应与灾害的智能感知；水圈和冰冻圈动力过程的地震感知；人类活动的智能感知；大气圈耦合过程以及声震耦合机制</dd></div><div class="fact"><dt>报告形式</dt><dd>专委会成立大会、特邀报告会、分会场报告</dd></div><div class="fact"><dt>费用</dt><dd>参会代表：12月10日（含）前1800元/人，12月10日后2000元/人；学生代表：12月10日（含）前900元/人，12月10日后1000元/人；展览费5000元/单位（提供1个宣传展位，减免2人会议费）</dd></div><div class="fact"><dt>时间节点</dt><dd>口头报告注册及报告题目填报 2026-12-10</dd></div><div class="fact"><dt>通知轮次</dt><dd>第1号通知</dd></div><div class="fact"><dt>会议等级</dt><dd>国家级</dd></div><div class="fact"><dt>认定依据</dt><dd>主办方为中国地震学会（中国科协主管国家一级学会）环境地震学专业委员会筹备组，学会专委会按认定表为国家级。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.ssoc.org.cn/Detail1.html?id=10&amp;contentId=640" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
             </dl>
           </div>
         </details>
-
-    <details class="card">
-          <summary>
+    <details class="card" data-id="m34">
+      <summary>
+      <span class="card-topline"><span class="topline-left"><span class="society">中国灾害防御协会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
+      <h3 class="card-name">第三届交通基础设施防灾减灾技术研讨会暨第二届徐邦栋讲座</h3>
+      <span class="card-row"><span class="card-place">广东省珠</span><span class="card-date">12-25 至 12-27</span></span>
+    </summary>
+          <div class="card-body">
+            <dl class="facts">
+              <div class="fact"><dt>报到与会期</dt><dd>2026-12-25 至 2026-12-27</dd></div><div class="fact"><dt>详细地址</dt><dd>广东省珠海市</dd></div><div class="fact"><dt>主办</dt><dd>中国灾害防御协会、中国岩石力学与工程学会</dd></div><div class="fact"><dt>承办</dt><dd>承办：中山大学、中国灾害防御协会交通分会、中国岩石力学与工程学会滑坡与工程边坡分会、中国岩石力学与工程学会地面岩石工程专业委员会、中国岩石力学与工程学会人工智能技术实用化专业委员会、隧道工程灾变防控与智能建养全国重点实验室</dd></div><div class="fact"><dt>专题</dt><dd>气候变化下交通基础设施防灾减灾</dd></div><div class="fact"><dt>报告形式</dt><dd>特邀报告、专题报告、学术交流、第二届徐邦栋讲座</dd></div><div class="fact"><dt>费用</dt><dd>12月15日（含）前注册报名并交费：正式代表2000元/人、学生代表800元/人；12月15日（不含）后注册报名或现场交费：正式代表2300元/人、学生代表1000元/人</dd></div><div class="fact"><dt>时间节点</dt><dd>论文投稿 2026-12-01；报名 2026-12-18</dd></div><div class="fact"><dt>通知轮次</dt><dd>一号通知</dd></div><div class="fact"><dt>会议等级</dt><dd>待核</dd></div><div class="fact"><dt>认定依据</dt><dd>中国灾害防御协会主管单位通知未写明，另一主办方中国岩石力学与工程学会层级亦无认定依据，标待核。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="http://www.zaihai.cn/html/gongzuodongtai/tongzhigonggao/20261015/6ad15da0c48c4a058dc74e19.html" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
+            </dl>
+          </div>
+        </details>
+    <details class="card" data-id="m28">
+      <summary>
       <span class="card-topline"><span class="topline-left"><span class="society">中国生态学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">国际城市生态学会中国分会第四届学术研讨会</h3>
-      <span class="card-row"><span class="card-place">厦门</span><span class="card-date">2027-01-08 至 01-10</span></span>
+      <h3 class="card-name">第六届全国生态工程学学术研讨会暨第十一届全国生态修复研究生学术大会</h3>
+      <span class="card-row"><span class="card-place">湖北省武</span><span class="card-date">12-25 至 12-26</span></span>
     </summary>
           <div class="card-body">
             <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国生态学会</dd></div>
-              <div class="fact"><dt>报到与会期</dt><dd>2027-01-08 报到；会期 01-08 至 01-10</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>厦门集美温德姆至尊豪廷大酒店，立功路121号</dd></div>
-              <div class="fact"><dt>费用</dt><dd>12-08 前：SURE会员 1350 / 非会员 1800 / 学生 950</dd></div>
-              <div class="fact"><dt>时间节点</dt><dd>摘要截止 12-18</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办单位属于中国科协主管的国家一级学会或其分支机构</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.esc.org.cn/detail.html?contentId=3104&amp;id=43" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
+              <div class="fact"><dt>报到与会期</dt><dd>2026-12-25 至 2026-12-26</dd></div><div class="fact"><dt>详细地址</dt><dd>华中科技大学</dd></div><div class="fact"><dt>主办</dt><dd>中国生态学学会生态工程专业委员会</dd></div><div class="fact"><dt>承办</dt><dd>承办：华中科技大学、湖北省化学化工学会环境化学化工专业委员会、武汉轻工大学、中冶南方都市环保工程技术股份有限公司、生态修复网|易修复学院；协办：中国农业工程学会土地利用工程专业委员会、中国水土保持学会工程绿化专业委员会、中国煤炭学会土地复垦与生态修复专业委员会、中国环境科学学会土壤与地下水环境专业委员会、中国林学会盐碱地分会</dd></div><div class="fact"><dt>专题</dt><dd>生态工程助力减污降碳扩绿与资源循环利用</dd></div><div class="fact"><dt>报告形式</dt><dd>大会报告、口头报告（研讨会）、研究生学术大会报告</dd></div><div class="fact"><dt>费用</dt><dd>会议注册费1600元/人；在读学生800元/人；参与研究生学术大会报告的学生免注册费</dd></div><div class="fact"><dt>时间节点</dt><dd>生态工程学学术研讨会报告摘要提交 2026-12-10；研究生学术大会成果提交 2026-12-10</dd></div><div class="fact"><dt>通知轮次</dt><dd>第一轮通知</dd></div><div class="fact"><dt>会议等级</dt><dd>国家级</dd></div><div class="fact"><dt>认定依据</dt><dd>中国生态学会生态工程专业委员会隶属中国生态学会（国家一级学会），专委会定为国家级。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.esc.org.cn/detail.html?id=43&amp;contentId=3112" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
             </dl>
           </div>
         </details>
-
-    <details class="card">
-          <summary>
+    <details class="card" data-id="m22">
+      <summary>
+      <span class="card-topline"><span class="topline-left"><span class="society">中国化工学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
+      <h3 class="card-name">第六届工程热化学学术会议（ETC2026）</h3>
+      <span class="card-row"><span class="card-place">福建省厦</span><span class="card-date">12-25 至 12-27</span></span>
+    </summary>
+          <div class="card-body">
+            <dl class="facts">
+              <div class="fact"><dt>报到与会期</dt><dd>2026-12-25 至 2026-12-27</dd></div><div class="fact"><dt>详细地址</dt><dd>厦门市（第二轮通知：会议地址不变，具体会场见第一轮通知安排）</dd></div><div class="fact"><dt>主办</dt><dd>中国化工学会工程热化学专业委员会（主办）</dd></div><div class="fact"><dt>承办</dt><dd>厦门大学（承办）</dd></div><div class="fact"><dt>专题</dt><dd>AI+工程热化学 赋能高质量发展</dd></div><div class="fact"><dt>报告形式</dt><dd>线下；大会报告、分会场报告、墙报</dd></div><div class="fact"><dt>费用</dt><dd>普通代表-提前缴费（2026年11月30日及之前）：2500元；普通代表-现场缴费（2026年11月30日后）：2800元；专业会员-提前缴费（2026年11月30日及之前）：2000元；专业会员-现场缴费（2026年11月30日后）：2300元；学生会员-提前缴费（2026年11月30日及之前）：1500元；学生会员-现场缴费（2026年11月30日后）：1800元</dd></div><div class="fact"><dt>时间节点</dt><dd>投稿截止（原2026-10-15，延长） 2026-11-30；提前缴费截止 2026-11-30</dd></div><div class="fact"><dt>通知轮次</dt><dd>第二轮通知（2026-10-09发布，会议由原定11月13-15日延期至12月25-27日）；第一轮通知（2026-08-18发布）</dd></div><div class="fact"><dt>会议等级</dt><dd>国家级</dd></div><div class="fact"><dt>认定依据</dt><dd>主办为中国化工学会工程热化学专业委员会，中国化工学会是国家一级学会，专委会定为国家级。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.ciesc.cn/site/content/4968.html" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
+            </dl>
+          </div>
+        </details>
+    <details class="card" data-id="m27">
+      <summary>
+      <span class="card-topline"><span class="topline-left"><span class="society">中国林学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
+      <h3 class="card-name">第五届梁希大讲堂</h3>
+      <span class="card-row"><span class="card-place">浙江省湖</span><span class="card-date">12-27 至 12-29</span></span>
+    </summary>
+          <div class="card-body">
+            <dl class="facts">
+              <div class="fact"><dt>报到与会期</dt><dd>2026-12-27 至 2026-12-29</dd></div><div class="fact"><dt>详细地址</dt><dd>艾德睿·第五季酒店（燎原村南路48号）</dd></div><div class="fact"><dt>主办</dt><dd>中国林学会</dd></div><div class="fact"><dt>承办</dt><dd>承办：湖州市林业局、浙江省林学会、中国林学会学术部；协办：德清县自然资源和规划局、浙江农林大学、中国林业科学研究院亚热带林业研究所、国家林业和草原局竹子研究开发中心、湖州市林学会、湖州市梁希森林公园管理处</dd></div><div class="fact"><dt>报告形式</dt><dd>开幕式、主旨报告、专题报告、现场学习交流</dd></div><div class="fact"><dt>费用</dt><dd>会议不收取注册费</dd></div><div class="fact"><dt>时间节点</dt><dd>参会回执提交 2026-12-17</dd></div><div class="fact"><dt>通知轮次</dt><dd>单轮通知（2026-12-01发布）</dd></div><div class="fact"><dt>会议等级</dt><dd>国家级</dd></div><div class="fact"><dt>认定依据</dt><dd>主办为中国林学会本会，属国家一级学会，会议定为国家级。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.csf.org.cn/zhListDetail.html?id=145&amp;contentId=60374" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
+            </dl>
+          </div>
+        </details>
+    <details class="card" data-id="m25">
+      <summary>
       <span class="card-topline"><span class="topline-left"><span class="society">中国林学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
       <h3 class="card-name">2026林业科学问题南京会议</h3>
-      <span class="card-row"><span class="card-place">南京</span><span class="card-date">2027-01-08 至 01-10</span></span>
+      <span class="card-row"><span class="card-place">江苏省南</span><span class="card-date">01-08 至 01-10</span></span>
     </summary>
           <div class="card-body">
             <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国林学会</dd></div>
-              <div class="fact"><dt>会期</dt><dd>2027-01-08 至 01-10</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>江苏南京</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国林学会</dd></div>
-              <div class="fact"><dt>费用</dt><dd>不收注册费</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办单位属于中国科协主管的国家一级学会或其分支机构</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.csf.org.cn/zhListDetail.html?contentId=60371&amp;id=145" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
+              <div class="fact"><dt>报到与会期</dt><dd>2027-01-08 至 2027-01-10</dd></div><div class="fact"><dt>详细地址</dt><dd>江苏省南京市</dd></div><div class="fact"><dt>主办</dt><dd>中国林学会</dd></div><div class="fact"><dt>承办</dt><dd>承办：中国林学会学术部、中国林学会林木遗传育种分会、南京林业大学科技处</dd></div><div class="fact"><dt>报告形式</dt><dd>重大科学问题集中审议、专题研讨</dd></div><div class="fact"><dt>费用</dt><dd>会议不收取注册费</dd></div><div class="fact"><dt>时间节点</dt><dd>林业领域重大科学问题推荐表提交 2026-12-20</dd></div><div class="fact"><dt>通知轮次</dt><dd>单轮通知（2026-11-24发布）</dd></div><div class="fact"><dt>会议等级</dt><dd>国家级</dd></div><div class="fact"><dt>认定依据</dt><dd>主办为中国林学会本会，属国家一级学会，会议定为国家级。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.csf.org.cn/zhListDetail.html?id=145&amp;contentId=60371" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
             </dl>
           </div>
         </details>
-
-    <details class="card">
-          <summary>
+    <details class="card" data-id="m29">
+      <summary>
+      <span class="card-topline"><span class="topline-left"><span class="society">中国生态学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
+      <h3 class="card-name">国际城市生态学会中国分会（SURE-China）第四届学术研讨会暨城市更新与健康城市：推动绿色与高质量城市发展会议</h3>
+      <span class="card-row"><span class="card-place">福建省厦</span><span class="card-date">01-08 至 01-10</span></span>
+    </summary>
+          <div class="card-body">
+            <dl class="facts">
+              <div class="fact"><dt>报到与会期</dt><dd>2027-01-08 至 2027-01-10</dd></div><div class="fact"><dt>详细地址</dt><dd>厦门集美温德姆至尊豪廷大酒店（福建省厦门市集美区立功路121号）</dd></div><div class="fact"><dt>主办</dt><dd>国际城市生态学会中国分会、中国生态学学会、中国科学院城市环境研究所</dd></div><div class="fact"><dt>承办</dt><dd>承办：中国科学院城市环境研究所城市韧性与安全研究中心；协办：中国科学院生态环境研究中心、北京大学城市与环境学院、上海交通大学设计学院、厦门大学环境与生态学院、天津大学建筑学院、南京信息工程大学地理科学学院、福州大学建筑学院</dd></div><div class="fact"><dt>专题</dt><dd>城市更新与健康城市：推动绿色与高质量城市发展</dd></div><div class="fact"><dt>报告形式</dt><dd>大会特邀报告、24个专题分会场报告、口头汇报</dd></div><div class="fact"><dt>费用</dt><dd>非学生参会者、SURE会员：12月8日（含）前1350元/人、12月8日后1600元/人；非学生参会者、非会员：12月8日（含）前1800元/人、12月8日后2050元/人；学生参会者：12月8日（含）前950元/人、12月8日后1150元/人</dd></div><div class="fact"><dt>时间节点</dt><dd>会议报告摘要提交 2026-12-18</dd></div><div class="fact"><dt>通知轮次</dt><dd>第二轮通知</dd></div><div class="fact"><dt>会议等级</dt><dd>国家级</dd></div><div class="fact"><dt>认定依据</dt><dd>中国生态学会为直接主办单位，属国家一级学会，国际组织分会主办不影响其国家级认定。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.esc.org.cn/detail.html?id=43&amp;contentId=3104" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
+            </dl>
+          </div>
+        </details>
+    <details class="card" data-id="m31">
+      <summary>
       <span class="card-topline"><span class="topline-left"><span class="society">中国遥感应用协会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">2027第二届上海商业航天大会</h3>
-      <span class="card-row"><span class="card-place">上海</span><span class="card-date">2027-03-17 至 03-19</span></span>
+      <h3 class="card-name">2027第二届上海商业航天大会（CACE2027）</h3>
+      <span class="card-row"><span class="card-place">上海</span><span class="card-date">03-17 至 03-19</span></span>
     </summary>
           <div class="card-body">
             <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国遥感应用协会</dd></div>
-              <div class="fact"><dt>会期</dt><dd>拟 2027-03-17 至 03-19</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>上海世博展览馆</dd></div>
-              <div class="fact"><dt>费用</dt><dd>会务费：国内企业 1880 元</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>省部级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办单位为部委主管的全国性协会</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.carsa.org.cn/site/content/1425.html" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
+              <div class="fact"><dt>报到与会期</dt><dd>2027-03-17 至 2027-03-19</dd></div><div class="fact"><dt>详细地址</dt><dd>上海世博展览馆</dd></div><div class="fact"><dt>主办</dt><dd>中国遥感应用协会（会同商业航天创新联合体等方面）</dd></div><div class="fact"><dt>专题</dt><dd>把握时代机遇·共赢产业未来</dd></div><div class="fact"><dt>报告形式</dt><dd>产业主旨报告、专题分论坛、行业闭门技术沙龙、地方政府推介、企业新品发布专场；同期举办2027第二届上海商业航天展览会</dd></div><div class="fact"><dt>费用</dt><dd>国内企业1880元/位；国外企业680美金/位；各国政府官员、驻华（沪）使领馆参赞以上的外交官与各省（市）县相关领导参会免费</dd></div><div class="fact"><dt>通知轮次</dt><dd>第一轮通知（中遥发〔2026〕391号，落款2026-10-30）</dd></div><div class="fact"><dt>会议等级</dt><dd>待核</dd></div><div class="fact"><dt>认定依据</dt><dd>唯一主办方中国遥感应用协会的主管单位通知未写明，按规则标待核。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.carsa.org.cn/site/content/1425.html" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
             </dl>
           </div>
         </details>
-
-    <details class="card">
-          <summary>
+    <details class="card" data-id="m20">
+      <summary>
       <span class="card-topline"><span class="topline-left"><span class="society">中国石油学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">第九届中国国际管道会议 CIPC2027</h3>
-      <span class="card-row"><span class="card-place">北京</span><span class="card-date">2027-04-07 至 04-09</span></span>
+      <h3 class="card-name">第九届中国国际管道会议（CIPC2027）暨技术装备与成果展</h3>
+      <span class="card-row"><span class="card-place">北京</span><span class="card-date">04-07 至 04-09</span></span>
     </summary>
           <div class="card-body">
             <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国石油学会</dd></div>
-              <div class="fact"><dt>会期</dt><dd>2027-04-07 至 04-09</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>北京国家会议中心</dd></div>
-              <div class="fact"><dt>主办</dt><dd>国家管网科技部、中国石油学会石油储运专委会、中国石油大学等</dd></div>
-              <div class="fact"><dt>时间节点</dt><dd>论文全文截止 2026-12-31</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办单位属于中国科协主管的国家一级学会或其分支机构</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://cipc.cps.org.cn/" target="_blank" rel="noopener">会议官网</a></dd></div>
+              <div class="fact"><dt>报到与会期</dt><dd>2027-04-07 至 2027-04-09</dd></div><div class="fact"><dt>详细地址</dt><dd>北京国家会议中心</dd></div><div class="fact"><dt>主办</dt><dd>国家石油天然气管网集团有限公司科技部、中国石油学会石油储运专业委员会、中国石油集团工程材料研究院有限公司、中国石油大学（华东）、中国石油大学（北京）（主办）</dd></div><div class="fact"><dt>承办</dt><dd>中国石油集团工程材料研究院有限公司、国家石油天然气管网集团有限公司科学技术研究总院分公司、中国石油管道局工程有限公司、北京中油能源石油石化科技中心、油气储运杂志社（承办）</dd></div><div class="fact"><dt>专题</dt><dd>能源安全与储运战略；管道建设（设计、施工、项目管理等）；材料与装备；输送与储存（油气、新能源、二氧化碳等）；安全与维护；数字化与智能化；低碳与环保</dd></div><div class="fact"><dt>报告形式</dt><dd>线下；大会/专题论坛报告＋技术装备与成果展</dd></div><div class="fact"><dt>时间节点</dt><dd>论文提交截止 2026-12-31；注册开启 2026-07-14</dd></div><div class="fact"><dt>通知轮次</dt><dd>会议官网首页（重要日期栏）</dd></div><div class="fact"><dt>会议等级</dt><dd>国家级</dd></div><div class="fact"><dt>认定依据</dt><dd>主办方含中国石油学会石油储运专业委员会，中国石油学会是中国科协主管的国家一级学会，其专委会按认定表同为国家级。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://cipc.cps.org.cn/" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
             </dl>
           </div>
         </details>
-
-    <details class="card">
-          <summary>
+    <details class="card" data-id="m32">
+      <summary>
       <span class="card-topline"><span class="topline-left"><span class="society">中国遥感应用协会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
       <h3 class="card-name">第五届国际商业航天应用大会</h3>
-      <span class="card-row"><span class="card-place">北京</span><span class="card-date">2027-04-08 至 04-10</span></span>
+      <span class="card-row"><span class="card-place">北京</span><span class="card-date">04-08 至 04-10</span></span>
     </summary>
           <div class="card-body">
             <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国遥感应用协会</dd></div>
-              <div class="fact"><dt>会期</dt><dd>2027-04-08 至 04-10</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>北京国家会议中心二期</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国遥感应用协会</dd></div>
-              <div class="fact"><dt>费用</dt><dd>学生或退休 1300 元；会员 2000 元；企业及其他 2500 元</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>省部级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办单位为部委主管的全国性协会</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="http://www.carsa.org.cn/site/content/1414.html" target="_blank" rel="noopener">协会官网通知页</a></dd></div>
+              <div class="fact"><dt>报到与会期</dt><dd>2027-04-08 至 2027-04-10</dd></div><div class="fact"><dt>详细地址</dt><dd>北京国家会议中心二期</dd></div><div class="fact"><dt>主办</dt><dd>中国遥感应用协会（进一步联合商业航天创新联合体等方面）</dd></div><div class="fact"><dt>专题</dt><dd>星联万物 天助百业（拟定）</dd></div><div class="fact"><dt>报告形式</dt><dd>大会报告；同期举行第三届国际空天信息与商业航天展览会</dd></div><div class="fact"><dt>费用</dt><dd>在校学生或退休人员1300元/人；协会会员2000元/人；企业及其他人员2500元/人</dd></div><div class="fact"><dt>通知轮次</dt><dd>第一轮通知（中遥发〔2026〕303号）</dd></div><div class="fact"><dt>会议等级</dt><dd>待核</dd></div><div class="fact"><dt>认定依据</dt><dd>唯一主办方中国遥感应用协会的主管单位通知未写明，按规则标待核。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.carsa.org.cn/site/content/1414.html" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
             </dl>
           </div>
         </details>
-
-    <details class="card">
-          <summary>
+    <details class="card" data-id="m16">
+      <summary>
+      <span class="card-topline"><span class="topline-left"><span class="society">中国土壤学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
+      <h3 class="card-name">第八届全国环境微塑料污染与管控学术研讨会</h3>
+      <span class="card-row"><span class="card-place">北京</span><span class="card-date">04-16 至 04-19</span></span>
+    </summary>
+          <div class="card-body">
+            <dl class="facts">
+              <div class="fact"><dt>报到与会期</dt><dd>2027-04-16 至 2027-04-19</dd></div><div class="fact"><dt>详细地址</dt><dd>北京</dd></div><div class="fact"><dt>主办</dt><dd>中国土壤学会环境微塑料专业委员会</dd></div><div class="fact"><dt>承办</dt><dd>中国农业大学资源与环境学院、北京市农林科学院质量标准与检测技术研究所</dd></div><div class="fact"><dt>专题</dt><dd>环境微/纳塑料污染机制与效应、“筛查—评估—管控—治理”全链条（专题名称、召集人及征稿范围见第二轮通知）</dd></div><div class="fact"><dt>报告形式</dt><dd>大会报告、分会场（专题）报告、墙报展示；研究生专场论坛</dd></div><div class="fact"><dt>时间节点</dt><dd>会议网址、注册时间及截止时间、注册费用等 详见第二轮会议通知（原文未给出具体日期）</dd></div><div class="fact"><dt>通知轮次</dt><dd>第一轮通知（2026-11-30发布）</dd></div><div class="fact"><dt>会议等级</dt><dd>国家级</dd></div><div class="fact"><dt>认定依据</dt><dd>主办方为中国土壤学会（中国科协主管国家一级学会）环境微塑料专业委员会，学会专委会按认定表为国家级。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.csss.org.cn/news/exchange/%E7%AC%AC%E5%85%AB%E5%B1%8A%E5%85%A8%E5%9B%BD%E7%8E%AF%E5%A2%83%E5%BE%AE%E5%A1%91%E6%96%99%E6%B1%A1%E6%9F%93%E4%B8%8E%E7%AE%A1%E6%8E%A7%E5%AD%A6%E6%9C%AF%E7%A0%94%E8%AE%A8%E4%BC%9A-%E7%AC%AC%E4%B8%80%E8%BD%AE%E9%80%9A%E7%9F%A5" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
+            </dl>
+          </div>
+        </details>
+    <details class="card" data-id="m14">
+      <summary>
+      <span class="card-topline"><span class="topline-left"><span class="society">中国矿物岩石地球化学学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
+      <h3 class="card-name">中国矿物岩石地球化学学会第二十届学术年会</h3>
+      <span class="card-row"><span class="card-place">天津</span><span class="card-date">04-23 至 04-26</span></span>
+    </summary>
+          <div class="card-body">
+            <dl class="facts">
+              <div class="fact"><dt>报到与会期</dt><dd>2027-04-23 至 2027-04-26</dd></div><div class="fact"><dt>详细地址</dt><dd>天津</dd></div><div class="fact"><dt>主办</dt><dd>中国矿物岩石地球化学学会</dd></div><div class="fact"><dt>承办</dt><dd>天津大学地球系统科学学院</dd></div><div class="fact"><dt>报告形式</dt><dd>大会学术报告、专题学术报告、展报；编辑出版会议论文摘要集</dd></div><div class="fact"><dt>时间节点</dt><dd>分会场专题建议表返回 2026-07-31</dd></div><div class="fact"><dt>通知轮次</dt><dd>分会场专题征集通知（2026-07-14发布；年会拟定2027-04-23至26日）</dd></div><div class="fact"><dt>会议等级</dt><dd>国家级</dd></div><div class="fact"><dt>认定依据</dt><dd>主办方中国矿物岩石地球化学学会系中国科协主管的国家一级学会，按认定表其学术年会为国家级。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="http://www.csmpg.org.cn/tzgg2017/202607/t20260714_849618.html" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
+            </dl>
+          </div>
+        </details>
+    <details class="card" data-id="m05">
+      <summary>
+      <span class="card-topline"><span class="topline-left"><span class="society">中国地球物理学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
+      <h3 class="card-name">第九届亚太近地表地球科学与工程会议（NSGE 2027，EAGE Asia Pacific Meeting on Near Surface Geoscience and Engineering）</h3>
+      <span class="card-row"><span class="card-place">泰国清迈</span><span class="card-date">05-11 至 05-13</span></span>
+    </summary>
+          <div class="card-body">
+            <dl class="facts">
+              <div class="fact"><dt>报到与会期</dt><dd>2027-05-11 至 2027-05-13</dd></div><div class="fact"><dt>详细地址</dt><dd>泰国清迈</dd></div><div class="fact"><dt>主办</dt><dd>欧洲地球科学家与工程师协会（EAGE）</dd></div><div class="fact"><dt>时间节点</dt><dd>摘要提交截止 2027-01-05</dd></div><div class="fact"><dt>通知轮次</dt><dd>第一号通知（First Announcement，2026-11发布）</dd></div><div class="fact"><dt>会议等级</dt><dd>待核</dd></div><div class="fact"><dt>认定依据</dt><dd>主办方为欧洲地球科学家与工程师协会（EAGE）等境外机构，中国地球物理学会仅转发而非主办，认定表无境外主办依据，证据不足待核。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.cgs.org.cn/zh-hans/node/362" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
+            </dl>
+          </div>
+        </details>
+    <details class="card" data-id="m04">
+      <summary>
+      <span class="card-topline"><span class="topline-left"><span class="society">中国地球物理学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
+      <h3 class="card-name">第五届重磁电方法及应用国际研讨会（GEM 2027 Wuhan）</h3>
+      <span class="card-row"><span class="card-place">武汉</span><span class="card-date">05-17 至 05-19</span></span>
+    </summary>
+          <div class="card-body">
+            <dl class="facts">
+              <div class="fact"><dt>报到与会期</dt><dd>2027-05-17 至 2027-05-19</dd></div><div class="fact"><dt>详细地址</dt><dd>中国武汉</dd></div><div class="fact"><dt>主办</dt><dd>美国勘探地球物理学家学会（SEG）、中国地球物理学会（联合主办）</dd></div><div class="fact"><dt>承办</dt><dd>中国地质大学（武汉）（支持单位）</dd></div><div class="fact"><dt>报告形式</dt><dd>特邀主旨报告、口头报告、展板（poster presentations）</dd></div><div class="fact"><dt>时间节点</dt><dd>摘要提交系统开放 2026-12-20；摘要提交截止 2027-01-31</dd></div><div class="fact"><dt>通知轮次</dt><dd>第一号通知（First Announcement，2026-12-06发布）</dd></div><div class="fact"><dt>会议等级</dt><dd>国家级</dd></div><div class="fact"><dt>认定依据</dt><dd>中方联合主办方中国地球物理学会系中国科协主管的国家一级学会，与其联合主办即按国家级认定。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.cgs.org.cn/zh-hans/node/375" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
+            </dl>
+          </div>
+        </details>
+    <details class="card" data-id="m12">
+      <summary>
+      <span class="card-topline"><span class="topline-left"><span class="society">中国矿物岩石地球化学学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
+      <h3 class="card-name">2027年岩石学与地球动力学青年论坛</h3>
+      <span class="card-row"><span class="card-place">长春</span><span class="card-date">05-21 至 05-23</span></span>
+    </summary>
+          <div class="card-body">
+            <dl class="facts">
+              <div class="fact"><dt>报到与会期</dt><dd>2027-05-21 至 2027-05-23</dd></div><div class="fact"><dt>详细地址</dt><dd>长春凯悦酒店（长春市朝阳区人民大街3233号）</dd></div><div class="fact"><dt>主办</dt><dd>中国矿物岩石地球化学学会岩浆岩专业委员会、化学地球动力学专业委员会、青年工作委员会；《岩石学报》编辑部</dd></div><div class="fact"><dt>承办</dt><dd>吉林大学</dd></div><div class="fact"><dt>报告形式</dt><dd>学术研讨（大会报告、专题交流）；会后野外地质调研（东北亚新生代典型火山地质作用，3天）</dd></div><div class="fact"><dt>费用</dt><dd>会议注册费用及缴费方式将在二号通知中详细说明（一号通知未列具体金额）</dd></div><div class="fact"><dt>时间节点</dt><dd>摘要投稿、报名、早期注册截止 2027-04-18</dd></div><div class="fact"><dt>通知轮次</dt><dd>第一号通知</dd></div><div class="fact"><dt>会议等级</dt><dd>国家级</dd></div><div class="fact"><dt>认定依据</dt><dd>主办方岩浆岩专委会、化学地球动力学专委会、青年工作委员会均系中国科协主管国家一级学会中国矿物岩石地球化学学会的分支机构，按认定表学会专委会不降为省部级。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="http://www.csmpg.org.cn/tzgg2017/202612/t20261202_867427.html" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
+            </dl>
+          </div>
+        </details>
+    <details class="card" data-id="m02">
+      <summary>
+      <span class="card-topline"><span class="topline-left"><span class="society">中国地理学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
+      <h3 class="card-name">第七届亚洲地理大会（ACG 2027）</h3>
+      <span class="card-row"><span class="card-place">泰国曼谷</span><span class="card-date">07-07 至 07-09</span></span>
+    </summary>
+          <div class="card-body">
+            <dl class="facts">
+              <div class="fact"><dt>报到与会期</dt><dd>2027-07-07 至 2027-07-09</dd></div><div class="fact"><dt>详细地址</dt><dd>开幕式：泰国曼谷朱拉隆功大学（Chulalongkorn University）；学术交流分会场：曼谷文华中心点大酒店（Mandarin Hotel Bangkok）</dd></div><div class="fact"><dt>主办</dt><dd>泰国地理学会（Geographical Association of Thailand）、朱拉隆功大学文学院地理系、亚洲地理学会（Asian Geographical Association）</dd></div><div class="fact"><dt>专题</dt><dd>Mapping Change, Shaping Futures: Geography and Geoinformatics for a Sustainable Asia（描绘变迁，塑造未来：地理学与地理信息科学促进亚洲可持续发展）</dd></div><div class="fact"><dt>费用</dt><dd>学生参会者：早鸟注册6100泰铢（约180美元）；普通注册7800泰铢（约230美元）；高校教师及科研人员：早鸟注册9500泰铢（约280美元）；普通注册11000泰铢（约330美元）；随行人员：早鸟注册6800泰铢（约200美元）；普通注册6800泰铢（约200美元）</dd></div><div class="fact"><dt>时间节点</dt><dd>全文提交 2026-10-01至2027-02-28；摘要提交 2026-10-01至2027-03-15；摘要接受通知 2027-04-01；全文接受通知 2027-05-30；早鸟注册 2027-01-01至2027-04-15；普通注册 2027-04-16至2027-05-31</dd></div><div class="fact"><dt>通知轮次</dt><dd>第一号通知</dd></div><div class="fact"><dt>会议等级</dt><dd>待核</dd></div><div class="fact"><dt>认定依据</dt><dd>主办方为泰国地理学会、朱拉隆功大学、亚洲地理学会等境外机构，中国地理学会仅转发通知而非主办，认定表无境外主办条款，证据不足待核。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.gsc.org.cn/gsc/xueshuDetail.html?id=54&amp;contentId=2568" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
+            </dl>
+          </div>
+        </details>
+    <details class="card" data-id="m13">
+      <summary>
       <span class="card-topline"><span class="topline-left"><span class="society">中国矿物岩石地球化学学会</span></span><span class="topline-right"><span class="status tag-upcoming">即将召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
       <h3 class="card-name">第十九届全国古地理学及沉积学学术会议</h3>
-      <span class="card-row"><span class="card-place">昆明</span><span class="card-date">2027-10-03 至 10-05</span></span>
+      <span class="card-row"><span class="card-place">云南大学东陆校区</span><span class="card-date">10-03 至 10-05</span></span>
     </summary>
           <div class="card-body">
             <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国矿物岩石地球化学学会</dd></div>
-              <div class="fact"><dt>报到与会期</dt><dd>报到 2027-10-02；会期 10-03 至 10-05</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>昆明云南大学东陆校区</dd></div>
-              <div class="fact"><dt>主办</dt><dd>学会多个专委会（详见原文）</dd></div>
-              <div class="fact"><dt>时间节点</dt><dd>摘要截止 2027-09-01</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办单位属于中国科协主管的国家一级学会或其分支机构</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="http://www.csmpg.org.cn/tzgg2017/202610/t20261013_860466.html" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
+              <div class="fact"><dt>报到与会期</dt><dd>2027-10-03 至 2027-10-05</dd></div><div class="fact"><dt>详细地址</dt><dd>云南省昆明市五华区翠湖北路2号</dd></div><div class="fact"><dt>主办</dt><dd>中国矿物岩石地球化学学会岩相古地理专业委员会、International Society of Palaeogeography（ISP，国际古地理学会）、中国矿物岩石地球化学学会沉积学专业委员会、中国地质学会沉积地质专业委员会、中国地质学会地层古生物专业委员会、中国石油学会石油地质专业委员会、SEPM（Society for Sedimentary Geology）</dd></div><div class="fact"><dt>承办</dt><dd>云南大学古生物研究院、云南省地球系统科学重点实验室</dd></div><div class="fact"><dt>专题</dt><dd>立足地球多圈层耦合，智能驱动古地理学与沉积学创新发展；古地理学及沉积学研究新进展；沉积盆地动力学与沉积成矿作用；地球多圈层耦合；数智古地理学与沉积学；云南及西南地区地质演化与资源环境</dd></div><div class="fact"><dt>报告形式</dt><dd>大会发言、分组发言、成果展示；会后地质考察1-3天</dd></div><div class="fact"><dt>费用</dt><dd>会务费2600元/人；中国矿物岩石地球化学学会会员或国际古地理学会会员2300元/人；学生代表、陪同人员1500元/人；参加会后地质考察另交地质考察费（标准见二号通知）</dd></div><div class="fact"><dt>时间节点</dt><dd>论文摘要提交 2027-09-01；青年优秀论文全文提交 2027-09-02</dd></div><div class="fact"><dt>通知轮次</dt><dd>第一号通知（2026-10-13发布；二号通知将于2027年6月底发出）</dd></div><div class="fact"><dt>会议等级</dt><dd>国家级</dd></div><div class="fact"><dt>认定依据</dt><dd>主办方岩相古地理专委会系中国科协主管国家一级学会中国矿物岩石地球化学学会的专委会，按认定表为国家级。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="http://www.csmpg.org.cn/tzgg2017/202610/t20261013_860466.html" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
             </dl>
           </div>
         </details>
   </section>
-
   <section class="group" id="group-pending" aria-labelledby="t-pending">
-    <div class="group-heading"><h2 class="group-title" id="t-pending">日期待定</h2><span class="group-count"><span class="n">4</span> 场</span></div>
-
-    <details class="card">
-          <summary>
+    <div class="group-heading"><h2 class="group-title" id="t-pending">日期待定</h2><span class="group-count"><span class="n">6</span> 场</span></div>
+    <details class="card" data-id="m08">
+      <summary>
+      <span class="card-topline"><span class="topline-left"><span class="society">中国气象学会</span></span><span class="topline-right"><span class="status tag-pending">日期待定</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
+      <h3 class="card-name">2026年冰雪经济气象技术研讨会</h3>
+      <span class="card-row"><span class="card-place">黑龙江省</span><span class="card-date">日期待定</span></span>
+    </summary>
+          <div class="card-body">
+            <dl class="facts">
+              <div class="fact"><dt>详细地址</dt><dd>黑龙江省哈尔滨市</dd></div><div class="fact"><dt>主办</dt><dd>中国气象学会、黑龙江省气象局</dd></div><div class="fact"><dt>承办</dt><dd>黑龙江省气象学会、黑龙江省气象科学研究所</dd></div><div class="fact"><dt>专题</dt><dd>冰雪气象监测、预报、预警技术；冰雪经济场景灾害风险预警技术；冰雪运动、旅游、文化、装备、交通气象服务应用技术；重大冰雪赛事气象保障关键技术；气候变化背景下的冰雪资源监测评估技术；人工智能应用技术；冰雪生态气候价值转换研究；公共服务决策支持与科普</dd></div><div class="fact"><dt>报告形式</dt><dd>特邀报告、专题报告、墙报</dd></div><div class="fact"><dt>费用</dt><dd>说明：会议将根据预算收取注册费支撑会议相关支出（金额未公布）</dd></div><div class="fact"><dt>时间节点</dt><dd>论文摘要提交 2026-11-30</dd></div><div class="fact"><dt>通知轮次</dt><dd>筹备通知（中气会发〔2026〕138号，2026-11-09发布）</dd></div><div class="fact"><dt>会议等级</dt><dd>国家级</dd></div><div class="fact"><dt>认定依据</dt><dd>共同主办方中国气象学会系中国科协主管的国家一级学会，不因黑龙江省气象局共同主办而降级。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.cms1924.org/xuehui-station/noticeDetail.html?id=7784" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
+            </dl>
+          </div>
+        </details>
+    <details class="card" data-id="m18">
+      <summary>
+      <span class="card-topline"><span class="topline-left"><span class="society">中国环境科学学会</span></span><span class="topline-right"><span class="status tag-pending">日期待定</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
+      <h3 class="card-name">2026生态环境国际科学技术大会暨中国环境科学学会2026年科学技术年会</h3>
+      <span class="card-row"><span class="card-place">深圳</span><span class="card-date">日期待定</span></span>
+    </summary>
+          <div class="card-body">
+            <dl class="facts">
+              <div class="fact"><dt>详细地址</dt><dd>（原定深圳，延期后地点未在通知中明确）</dd></div><div class="fact"><dt>主办</dt><dd>中国环境科学学会</dd></div><div class="fact"><dt>报告形式</dt><dd>学术会议（主题、整体议程框架、分会场设置及报告安排保持不变）</dd></div><div class="fact"><dt>时间节点</dt><dd>征文、报告征集截止时间 随新会期同步顺延，具体以后续更新通知为准</dd></div><div class="fact"><dt>通知轮次</dt><dd>延期通知（原定2026年9月18-21日，延期至2026年11月下旬，具体会期另行通知）</dd></div><div class="fact"><dt>会议等级</dt><dd>国家级</dd></div><div class="fact"><dt>认定依据</dt><dd>主办方中国环境科学学会系中国科协主管的国家一级学会，按认定表其主办的大会为国家级。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.chinacses.org/site/content/6556.html" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
+            </dl>
+          </div>
+        </details>
+    <details class="card" data-id="m11">
+      <summary>
+      <span class="card-topline"><span class="topline-left"><span class="society">中国气象学会</span></span><span class="topline-right"><span class="status tag-pending">日期待定</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
+      <h3 class="card-name">2027年大气物理学术研讨会</h3>
+      <span class="card-row"><span class="card-place">福建省厦</span><span class="card-date">日期待定</span></span>
+    </summary>
+          <div class="card-body">
+            <dl class="facts">
+              <div class="fact"><dt>详细地址</dt><dd>福建省厦门市</dd></div><div class="fact"><dt>主办</dt><dd>中国气象学会</dd></div><div class="fact"><dt>通知轮次</dt><dd>会议网站（基本信息页）</dd></div><div class="fact"><dt>会议等级</dt><dd>国家级</dd></div><div class="fact"><dt>认定依据</dt><dd>主办方中国气象学会系中国科协主管的国家一级学会，按认定表其主办的研讨会为国家级。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://atmosphys2027.cms1924.org/" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
+            </dl>
+          </div>
+        </details>
+    <details class="card" data-id="m03">
+      <summary>
       <span class="card-topline"><span class="topline-left"><span class="society">中国地球物理学会</span></span><span class="topline-right"><span class="status tag-pending">日期待定</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
       <h3 class="card-name">深海深地能源资源探测技术研讨会</h3>
-      <span class="card-row"><span class="card-place">北京</span><span class="card-date">2026-12 待通知</span></span>
+      <span class="card-row"><span class="card-place">北京</span><span class="card-date">日期待定</span></span>
     </summary>
           <div class="card-body">
             <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国地球物理学会</dd></div>
-              <div class="fact"><dt>会期</dt><dd>2026年12月，具体日期待二号通知</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>北京市，具体地点待二号通知</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国地球物理学会、中海石油（中国）有限公司</dd></div>
-              <div class="fact"><dt>承办</dt><dd>中海油研究总院、中海油田服务</dd></div>
-              <div class="fact"><dt>专题</dt><dd>7 个专题：深部多圈层成藏成矿、油气深部探测、固体矿产、深部关键金属非金属矿产、地热与海洋能、协同勘探与多能融合、绿色低碳与CCS/CCUS</dd></div>
-              <div class="fact"><dt>费用</dt><dd>不收注册费；食宿统一安排，费用自理</dd></div>
-              <div class="fact"><dt>时间节点</dt><dd>报告题目截止 11-20</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办单位属于中国科协主管的国家一级学会或其分支机构</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="http://www.cgs.org.cn/zh-hans/node/122" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
+              <div class="fact"><dt>详细地址</dt><dd>北京市</dd></div><div class="fact"><dt>主办</dt><dd>中国地球物理学会、中海石油（中国）有限公司</dd></div><div class="fact"><dt>承办</dt><dd>中海油研究总院有限责任公司、中海油田服务股份有限公司</dd></div><div class="fact"><dt>专题</dt><dd>深海深地能源资源探测</dd></div><div class="fact"><dt>报告形式</dt><dd>开幕式、大会主题报告、分会场报告</dd></div><div class="fact"><dt>费用</dt><dd>全体：不收取注册费，参会人员食宿统一安排，费用自理</dd></div><div class="fact"><dt>时间节点</dt><dd>报告题目发送（报名） 2026-11-20</dd></div><div class="fact"><dt>通知轮次</dt><dd>一号通知（2026-10-16）</dd></div><div class="fact"><dt>会议等级</dt><dd>国家级</dd></div><div class="fact"><dt>认定依据</dt><dd>联合主办方之一中国地球物理学会系中国科协主管的国家一级学会，其联合主办的研讨会按认定表为国家级。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.cgs.org.cn/zh-hans/node/122" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
             </dl>
           </div>
         </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国环境科学学会</span></span><span class="topline-right"><span class="status tag-pending">日期待定</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">2026生态环境国际科学技术大会暨学会2026年科学技术年会</h3>
-      <span class="card-row"><span class="card-place">地点待通知</span><span class="card-date">2026-11 下旬 待通知</span></span>
+    <details class="card" data-id="m09">
+      <summary>
+      <span class="card-topline"><span class="topline-left"><span class="society">中国气象学会</span></span><span class="topline-right"><span class="status tag-pending">日期待定</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
+      <h3 class="card-name">第三届气象人工智能交流研讨会</h3>
+      <span class="card-row"><span class="card-place">深圳</span><span class="card-date">日期待定</span></span>
     </summary>
           <div class="card-body">
             <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国环境科学学会</dd></div>
-              <div class="fact"><dt>会期</dt><dd>已延期至 2026年11月下旬，具体会期另行通知</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>原定深圳，延期后地点以后续通知为准</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国环境科学学会</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办单位属于中国科协主管的国家一级学会或其分支机构</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.chinacses.org/site/content/6556.html" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
+              <div class="fact"><dt>详细地址</dt><dd>广东深圳</dd></div><div class="fact"><dt>主办</dt><dd>中国气象学会</dd></div><div class="fact"><dt>承办</dt><dd>中国气象学会气象人工智能专业委员会、清华大学地球系统科学系、国家气象中心、国家超级计算深圳中心、雄安气象人工智能创新研究院</dd></div><div class="fact"><dt>专题</dt><dd>人工智能监测与短临预报技术；人工智能天气-气候预报技术；人工智能大气环境监测模拟预报；大气物理和大气探测：AI交叉前沿与机理反演；数据与物理双驱动技术；人工智能预报保障与决策支持应用</dd></div><div class="fact"><dt>报告形式</dt><dd>特邀报告、大会报告、墙报交流</dd></div><div class="fact"><dt>费用</dt><dd>说明：会议将根据预算收取注册费支撑会议相关支出（金额未公布）</dd></div><div class="fact"><dt>时间节点</dt><dd>论文摘要提交 2026-12-07</dd></div><div class="fact"><dt>通知轮次</dt><dd>筹备通知（2026-11-13发布）</dd></div><div class="fact"><dt>会议等级</dt><dd>国家级</dd></div><div class="fact"><dt>认定依据</dt><dd>主办方中国气象学会系中国科协主管的国家一级学会，按认定表其主办的研讨会为国家级。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.cms1924.org/xuehui-station/noticeDetail.html?id=7825" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
             </dl>
           </div>
         </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国环境科学学会</span></span><span class="topline-right"><span class="status tag-pending">日期待定</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">联合国水大会线上边会</h3>
-      <span class="card-row"><span class="card-place">线上</span><span class="card-date">会期待定</span></span>
+    <details class="card" data-id="m10">
+      <summary>
+      <span class="card-topline"><span class="topline-left"><span class="society">中国气象学会</span></span><span class="topline-right"><span class="status tag-pending">日期待定</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
+      <h3 class="card-name">第三届金融气象学术年会</h3>
+      <span class="card-row"><span class="card-place">浙江省杭</span><span class="card-date">日期待定</span></span>
     </summary>
           <div class="card-body">
             <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国环境科学学会</dd></div>
-              <div class="fact"><dt>会期</dt><dd>待定</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>线上</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国环境科学学会（共同组织）</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办单位属于中国科协主管的国家一级学会或其分支机构</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.chinacses.org/site/content/6620.html" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
-            </dl>
-          </div>
-        </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国测绘学会</span></span><span class="topline-right"><span class="status tag-pending">日期待定</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">中国测绘学会第十四次会员代表大会</h3>
-      <span class="card-row"><span class="card-place">北京</span><span class="card-date">待通知</span></span>
-    </summary>
-          <div class="card-body">
-            <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国测绘学会</dd></div>
-              <div class="fact"><dt>会期</dt><dd>近期在北京召开，会期一天，具体时间另行通知</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>北京</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.csgpc.org/detail/28393.html" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
+              <div class="fact"><dt>详细地址</dt><dd>浙江省杭州市</dd></div><div class="fact"><dt>主办</dt><dd>中国气象学会</dd></div><div class="fact"><dt>承办</dt><dd>中国气象学会金融气象专业委员会</dd></div><div class="fact"><dt>专题</dt><dd>天气衍生品定价与风险测度；天气衍生品行业应用与产品设计；天气衍生品上市制度与市场生态；绿色投融资气象服务与气候金融；巨灾风险量化与保险气象风险减量</dd></div><div class="fact"><dt>报告形式</dt><dd>大会特邀报告、成果发布、分会场专题报告、墙报</dd></div><div class="fact"><dt>费用</dt><dd>说明：会议将根据预算收取注册费支撑会议相关支出（金额未公布）</dd></div><div class="fact"><dt>时间节点</dt><dd>专题报告摘要及案例投稿 2026-11-30</dd></div><div class="fact"><dt>通知轮次</dt><dd>筹备通知（中气会发〔2026〕124号，2026-10-05发布）</dd></div><div class="fact"><dt>会议等级</dt><dd>国家级</dd></div><div class="fact"><dt>认定依据</dt><dd>主办方中国气象学会系中国科协主管的国家一级学会，按认定表其主办的年会为国家级。</dd></div><div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://32486.cms1924.org/" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
             </dl>
           </div>
         </details>
   </section>
-
-  <section class="group" id="group-past" aria-labelledby="t-past">
-    <div class="group-heading"><h2 class="group-title" id="t-past">已召开</h2><span class="group-count"><span class="n">20</span> 场</span></div>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国地质学会</span></span><span class="topline-right"><span class="status tag-past">已召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">水文地质、健康地质与矿物中药专业委员会2026年年会</h3>
-      <span class="card-row"><span class="card-place">厦门</span><span class="card-date">11-02 至 11-03</span></span>
-    </summary>
-          <div class="card-body">
-            <dl class="facts">
-              <div class="fact"><dt>会期</dt><dd>11-02 至 11-03</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>厦门集美温德姆至尊豪庭大酒店，集美区立功路121号</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国地质学会</dd></div>
-              <div class="fact"><dt>主题</dt><dd>透视地下水圈，发展健康地学</dd></div>
-              <div class="fact"><dt>时间节点</dt><dd>报名缴费截止 10-25</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办中国地质学会相关专委会</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.geosociety.org.cn/?v1=v14&amp;v4=v21&amp;v2=6ab1ecc234c40&amp;v3=v41" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
-            </dl>
-          </div>
-        </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国地质学会</span></span><span class="topline-right"><span class="status tag-past">已召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">第二十二届全国数学地质与地学信息学术研讨会</h3>
-      <span class="card-row"><span class="card-place">武汉</span><span class="card-date">11-07 至 11-08</span></span>
-    </summary>
-          <div class="card-body">
-            <dl class="facts">
-              <div class="fact"><dt>会期</dt><dd>11-07 至 11-08</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>武汉光谷潮漫凯瑞国际酒店，高新大道408号</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国地质学会</dd></div>
-              <div class="fact"><dt>主题</dt><dd>地学 AI 新质生产力</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办中国地质学会</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.geosociety.org.cn/?v1=v14&amp;v4=v21&amp;v2=6ae971779ca82&amp;v3=v41" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
-            </dl>
-          </div>
-        </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国地质学会</span></span><span class="topline-right"><span class="status tag-past">已召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">中国地质学会地质学史专业委员会第34届学术年会</h3>
-      <span class="card-row"><span class="card-place">北京</span><span class="card-date">11-14（一天）</span></span>
-    </summary>
-          <div class="card-body">
-            <dl class="facts">
-              <div class="fact"><dt>会期</dt><dd>11-14，为期一天</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>中国地质大学（北京）地大国际会议中心</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国地质学会</dd></div>
-              <div class="fact"><dt>时间节点</dt><dd>报名回执截止 10-20</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办中国地质学会地质学史专委会</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.geosociety.org.cn/?v1=v14&amp;v4=v21&amp;v2=6abdc00c46646&amp;v3=v41" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
-            </dl>
-          </div>
-        </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国地质学会</span></span><span class="topline-right"><span class="status tag-past">已召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">第二十七届全国洞穴学术会议</h3>
-      <span class="card-row"><span class="card-place">南京</span><span class="card-date">11-13 至 11-15</span></span>
-    </summary>
-          <div class="card-body">
-            <dl class="facts">
-              <div class="fact"><dt>会期</dt><dd>11-13 至 11-15</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>南京大学地理与海洋科学学院学术报告厅</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国地质学会</dd></div>
-              <div class="fact"><dt>承办</dt><dd>洞穴专委会、南京大学地理与海洋科学学院</dd></div>
-              <div class="fact"><dt>主题</dt><dd>洞穴探测前沿技术与保护治理新路径</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办中国地质学会</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.geosociety.org.cn/?v1=v14&amp;v4=v21&amp;v2=6aaf6bb54795a&amp;v3=v41" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
-            </dl>
-          </div>
-        </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国地质学会</span></span><span class="topline-right"><span class="status tag-past">已召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">2026年全国城市地质学术年会</h3>
-      <span class="card-row"><span class="card-place">博鳌</span><span class="card-date">11-16 至 11-18</span></span>
-    </summary>
-          <div class="card-body">
-            <dl class="facts">
-              <div class="fact"><dt>会期</dt><dd>11-16 至 11-18</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>海南博鳌道纪海景大酒店</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国地质学会</dd></div>
-              <div class="fact"><dt>承办</dt><dd>城市地质专委会</dd></div>
-              <div class="fact"><dt>主题</dt><dd>筑牢城市地质安全基底，赋能地下空间开发利用</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办中国地质学会</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.geosociety.org.cn/?v1=v14&amp;v4=v21&amp;v2=6ad88c24eb256&amp;v3=v41" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
-            </dl>
-          </div>
-        </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国地质学会</span></span><span class="topline-right"><span class="status tag-past">已召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">第一届境外矿产勘查与矿业投资大会</h3>
-      <span class="card-row"><span class="card-place">厦门</span><span class="card-date">11-18 至 11-21</span></span>
-    </summary>
-          <div class="card-body">
-            <dl class="facts">
-              <div class="fact"><dt>会期</dt><dd>11-18 至 11-21</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>厦门悦华酒店，湖里区悦华路101号</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国地质学会、紫金矿业集团</dd></div>
-              <div class="fact"><dt>主题</dt><dd>创新驱动全球勘探，战略引领矿业投资</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>第一主办为中国地质学会</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.geosociety.org.cn/?v1=v14&amp;v4=v21&amp;v2=6abbb524884fa&amp;v3=v41" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
-            </dl>
-          </div>
-        </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国空间科学学会</span></span><span class="topline-right"><span class="status tag-past">已召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">GNOSIS26国际会议</h3>
-      <span class="card-row"><span class="card-place">线上</span><span class="card-date">11-24 至 11-25</span></span>
-    </summary>
-          <div class="card-body">
-            <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国空间科学学会</dd></div>
-              <div class="fact"><dt>会期</dt><dd>2026-11-24 至 11-25</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>线上</dd></div>
-              <div class="fact"><dt>主办</dt><dd>GNOSIS网络</dd></div>
-              <div class="fact"><dt>协办</dt><dd>中国空间科学学会</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.cssr.org.cn/a1421.html" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
-            </dl>
-          </div>
-        </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国地质学会</span></span><span class="topline-right"><span class="status tag-past">已召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">中国地质学会桩基无损检测专业委员会2026年学术研讨会</h3>
-      <span class="card-row"><span class="card-place">绍兴</span><span class="card-date">11-26 至 11-27</span></span>
-    </summary>
-          <div class="card-body">
-            <dl class="facts">
-              <div class="fact"><dt>报到与会期</dt><dd>报到 11-26；会期 11-26 至 11-27</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>绍兴越城开元名都大酒店，绍兴市越城区人民东路278号</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国地质学会</dd></div>
-              <div class="fact"><dt>承办</dt><dd>桩基无损检测专委会、浙江省工程勘察设计院集团、浙江有色地勘集团</dd></div>
-              <div class="fact"><dt>主题</dt><dd>基桩检测和工程物探技术创新应用（无分会场）</dd></div>
-              <div class="fact"><dt>报告形式</dt><dd>特邀专题报告与自由报告，自由报告择优安排；无展板</dd></div>
-              <div class="fact"><dt>费用</dt><dd>会员 1000 / 非会员 1200 / 学生 800；退休特邀免费；含餐，住宿自理</dd></div>
-              <div class="fact"><dt>时间节点</dt><dd>论文和 PPT 截止 11-20；不推荐现场报名</dd></div>
-              <div class="fact"><dt>通知轮次</dt><dd>二号通知</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.geosociety.org.cn/?v1=v14&amp;v4=v21&amp;v2=6aeae3cc1633b&amp;v3=v41" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
-            </dl>
-          </div>
-        </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国气象学会</span></span><span class="topline-right"><span class="status tag-past">已召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">第25届全国人工影响天气学术交流会</h3>
-      <span class="card-row"><span class="card-place">成都</span><span class="card-date">11-24 至 11-27</span></span>
-    </summary>
-          <div class="card-body">
-            <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国气象学会</dd></div>
-              <div class="fact"><dt>报到与会期</dt><dd>报到 11-24；交流 11-25 至 11-26；11-27 离会</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>成都市武侯区科华北路69号世外桃源酒店</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国气象学会、中国气象局人工影响天气中心、成都信息工程大学</dd></div>
-              <div class="fact"><dt>分会场</dt><dd>云雾降水探测、气溶胶云雾降水机理、催化作业技术、效果评估、AI应用、青年沙龙</dd></div>
-              <div class="fact"><dt>费用</dt><dd>会员 2000 / 非会员 2200 / 学生 1500；食宿统一安排，住宿交通自理</dd></div>
-              <div class="fact"><dt>时间节点</dt><dd>住房预订截止 11-18</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://cms1924.org/society-station-h5/detail.html?id=7778" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
-            </dl>
-          </div>
-        </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国环境科学学会</span></span><span class="topline-right"><span class="status tag-past">已召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">2026中日韩青年低碳论坛</h3>
-      <span class="card-row"><span class="card-place">韩国议政府</span><span class="card-date">11-25 至 11-27</span></span>
-    </summary>
-          <div class="card-body">
-            <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国环境科学学会</dd></div>
-              <div class="fact"><dt>会期</dt><dd>2026-11-25 至 11-27</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>韩国议政府市信韩大学</dd></div>
-              <div class="fact"><dt>主办</dt><dd>韩国可持续校园协会、中国环境科学学会、日本JST</dd></div>
-              <div class="fact"><dt>时间节点</dt><dd>技术方案征集截止 10-25</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.chinacses.org/site/content/6580.html" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
-            </dl>
-          </div>
-        </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国海洋学会</span></span><span class="topline-right"><span class="status tag-past">已召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">中国海洋学会2026年学术双年会</h3>
-      <span class="card-row"><span class="card-place">哈尔滨</span><span class="card-date">11-27 至 11-28</span></span>
-    </summary>
-          <div class="card-body">
-            <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国海洋学会</dd></div>
-              <div class="fact"><dt>报到与会期</dt><dd>报到 11-26；会期 11-27 至 11-28</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>哈尔滨市南岗区红旗大街301号华旗饭店</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国海洋学会</dd></div>
-              <div class="fact"><dt>承办</dt><dd>哈尔滨工程大学、中国海洋学会秘书处</dd></div>
-              <div class="fact"><dt>报告形式</dt><dd>大会主旨、高端访谈、分论坛</dd></div>
-              <div class="fact"><dt>费用</dt><dd>注册费 1500 / 学生会员 800</dd></div>
-              <div class="fact"><dt>时间节点</dt><dd>报名截止 11-15</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://mp.weixin.qq.com/s/7AiDjq3om4rYA_kjL4ITKg" target="_blank" rel="noopener">原文链接（微信推文）</a></dd></div>
-            </dl>
-          </div>
-        </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国地质灾害防治与生态修复协会</span></span><span class="topline-right"><span class="status tag-past">已召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">2026年地质灾害防治新技术新方法新设备推广交流会</h3>
-      <span class="card-row"><span class="card-place">广州</span><span class="card-date">11-26 至 11-28</span></span>
-    </summary>
-          <div class="card-body">
-            <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国地质灾害防治与生态修复协会</dd></div>
-              <div class="fact"><dt>报到与会期</dt><dd>报到 11-26；会期 11-26 至 11-28 上午</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>广州白云国际会议中心，白云大道南1039-1045号</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国地质灾害防治与生态修复协会</dd></div>
-              <div class="fact"><dt>费用</dt><dd>不收会议费；用餐统一安排，住宿自理</dd></div>
-              <div class="fact"><dt>时间节点</dt><dd>报名截止 11-24；发言题目报送 11-20</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.caghp.org.cn/detail/5792.html" target="_blank" rel="noopener">协会官网通知页</a></dd></div>
-            </dl>
-          </div>
-        </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国林学会</span></span><span class="topline-right"><span class="status tag-past">已召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">第二十一届竹业学术大会</h3>
-      <span class="card-row"><span class="card-place">肇庆</span><span class="card-date">11-25 至 11-28</span></span>
-    </summary>
-          <div class="card-body">
-            <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国林学会</dd></div>
-              <div class="fact"><dt>报到与会期</dt><dd>报到 11-25；会议 11-26 至 11-27；11-28 返程</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>广东肇庆广宁县御景假日酒店</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国林学会、中国竹产业协会、广宁县人民政府</dd></div>
-              <div class="fact"><dt>费用</dt><dd>一般代表 1200 / 学生 1000</dd></div>
-              <div class="fact"><dt>时间节点</dt><dd>报名和论文截止 11-10</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.csf.org.cn/zhListDetail.html?id=145&amp;contentId=60330" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
-            </dl>
-          </div>
-        </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国地质学会</span></span><span class="topline-right"><span class="status tag-past">已召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">第十四届全国同位素地质年代学与同位素地球化学学术讨论会</h3>
-      <span class="card-row"><span class="card-place">南京</span><span class="card-date">11-26 至 11-29</span></span>
-    </summary>
-          <div class="card-body">
-            <dl class="facts">
-              <div class="fact"><dt>报到与会期</dt><dd>报到 11-26；会期 11-26 至 11-29</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>南京大学国际会议中心</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国地质学会、中国矿物岩石地球化学学会</dd></div>
-              <div class="fact"><dt>承办</dt><dd>同位素地质专委会、同位素地球化学专委会、关键地球物质循环与成矿全国重点实验室、南京大学地球科学与工程学院、岩矿分析测试专委会、自然资源部同位素地质重点实验室</dd></div>
-              <div class="fact"><dt>专题</dt><dd>板块 6 组，共 24 专题：同位素分析技术及理论、高温和深地过程、低温和地表过程、能源和资源、环境和健康、行星和天体</dd></div>
-              <div class="fact"><dt>报告形式</dt><dd>口头报告按摘要安排，另有墙报</dd></div>
-              <div class="fact"><dt>费用</dt><dd>11月1日前：会员 2000 / 非会员 2200 / 学生 1000 / 随行 600；11月1日后：会员 2200 / 非会员 2400 / 学生 1200 / 随行 800；含餐，住宿自理</dd></div>
-              <div class="fact"><dt>时间节点</dt><dd>摘要投稿截止 2026-10-15；优惠注册截止 11-01</dd></div>
-              <div class="fact"><dt>通知轮次</dt><dd>二号通知</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.geosociety.org.cn/?v1=v14&amp;v4=v21&amp;v2=6a44db9484103&amp;v3=v41" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
-            </dl>
-          </div>
-        </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国地理学会</span></span><span class="topline-right"><span class="status tag-past">已召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">第11届HGIS沙龙</h3>
-      <span class="card-row"><span class="card-place">桂林</span><span class="card-date">11-28 至 11-29</span></span>
-    </summary>
-          <div class="card-body">
-            <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国地理学会</dd></div>
-              <div class="fact"><dt>报到与会期</dt><dd>报到 11-27；会期 11-28 至 11-29</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>广西师范大学王城校区，桂林市王城1号</dd></div>
-              <div class="fact"><dt>会议酒店</dt><dd>桂林大酒店，秀峰区中山北路1号</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国地理学会历史地理专业委员会</dd></div>
-              <div class="fact"><dt>承办</dt><dd>广西师范大学历史文化与旅游学院、历史地理研究中心</dd></div>
-              <div class="fact"><dt>议题</dt><dd>HGIS建设、数字人文、古旧地图、AI与历史地理教学、AI与历史人文地理、AI与华南边疆历史地理</dd></div>
-              <div class="fact"><dt>费用</dt><dd>不收会务费；提供餐饮，住宿交通自理</dd></div>
-              <div class="fact"><dt>时间节点</dt><dd>回执及摘要截止 2026-11-15</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="http://www.gsc.org.cn/gsc/xueshuDetail.html?id=54&amp;contentId=2544" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
-            </dl>
-          </div>
-        </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国地震学会</span></span><span class="topline-right"><span class="status tag-past">已召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">地壳深部探测专委会换届会议暨2026年深部探测学术年会</h3>
-      <span class="card-row"><span class="card-place">许昌</span><span class="card-date">11-27 至 11-29</span></span>
-    </summary>
-          <div class="card-body">
-            <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国地震学会</dd></div>
-              <div class="fact"><dt>报到与会期</dt><dd>报到 11-27；会议 11-28；11-29 疏散</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>许昌市颂锦大酒店</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国地震学会地壳深部探测专委会</dd></div>
-              <div class="fact"><dt>承办</dt><dd>中国地震局地球物理勘探中心、河南省地球物理学会</dd></div>
-              <div class="fact"><dt>交流方向</dt><dd>深部探测新技术、深部结构成像与地震危险性、数据处理与解释、装备研发、服务国家重大工程</dd></div>
-              <div class="fact"><dt>费用</dt><dd>正式代表 1500 / 学生 1000</dd></div>
-              <div class="fact"><dt>时间节点</dt><dd>口头报告注册截止 11-23</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.ssoc.org.cn/Detail1.html?id=10&amp;contentId=635" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
-            </dl>
-          </div>
-        </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国核学会</span></span><span class="topline-right"><span class="status tag-past">已召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">近距离治疗与智慧放疗分会2026学术年会</h3>
-      <span class="card-row"><span class="card-place">兰州</span><span class="card-date">11-27 至 11-29</span></span>
-    </summary>
-          <div class="card-body">
-            <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国核学会</dd></div>
-              <div class="fact"><dt>会期</dt><dd>2026-11-27 至 11-29</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>兰州，具体地点后续通知</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国核学会近距离治疗与智慧放疗分会、甘肃省抗癌协会</dd></div>
-              <div class="fact"><dt>时间节点</dt><dd>报名截止 10-30；摘要截止 10-31</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="http://m.ns.org.cn/site/content/9576.html" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
-            </dl>
-          </div>
-        </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国空间科学学会</span></span><span class="topline-right"><span class="status tag-past">已召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">第三十九届全国空间探测学术研讨会</h3>
-      <span class="card-row"><span class="card-place">惠州</span><span class="card-date">11-27 至 11-30</span></span>
-    </summary>
-          <div class="card-body">
-            <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国空间科学学会</dd></div>
-              <div class="fact"><dt>会期</dt><dd>2026-11-27 至 11-30</dd></div>
-              <div class="fact"><dt>详细地址</dt><dd>惠州康帝国际酒店</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国空间科学学会空间探测专委会</dd></div>
-              <div class="fact"><dt>承办</dt><dd>中科院近代物理研究所</dd></div>
-              <div class="fact"><dt>报告形式</dt><dd>以口头报告为主</dd></div>
-              <div class="fact"><dt>费用</dt><dd>会员 1400 / 非会员 1700</dd></div>
-              <div class="fact"><dt>时间节点</dt><dd>投稿截止 11-06</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://www.cssr.org.cn/a1415.html" target="_blank" rel="noopener">学会官网通知页</a></dd></div>
-            </dl>
-          </div>
-        </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国林学会</span></span><span class="topline-right"><span class="status tag-past">已召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">第十届珍贵树种学术研讨会</h3>
-      <span class="card-row"><span class="card-place">地点待定</span><span class="card-date">12-01（一天）</span></span>
-    </summary>
-          <div class="card-body">
-            <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国林学会</dd></div>
-              <div class="fact"><dt>会期</dt><dd>2026-12-01，为期一天</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国林学会</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办为中国林学会会议系统中的学术会议，中国林学会是中国科协主管的国家一级学会</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://meeting.csf.org.cn/Special/Index/index/meetingid/157.do" target="_blank" rel="noopener">学会会议系统</a></dd></div>
-            </dl>
-          </div>
-        </details>
-
-    <details class="card">
-          <summary>
-      <span class="card-topline"><span class="topline-left"><span class="society">中国林学会</span></span><span class="topline-right"><span class="status tag-past">已召开</span><span class="card-toggle" aria-hidden="true"><span class="toggle-label"></span><span class="toggle-mark"></span></span></span></span>
-      <h3 class="card-name">第九届杉木学术研讨会</h3>
-      <span class="card-row"><span class="card-place">地点待定</span><span class="card-date">12-04（一天）</span></span>
-    </summary>
-          <div class="card-body">
-            <dl class="facts">
-              <div class="fact"><dt>学会</dt><dd>中国林学会</dd></div>
-              <div class="fact"><dt>会期</dt><dd>2026-12-04，为期一天</dd></div>
-              <div class="fact"><dt>主办</dt><dd>中国林学会</dd></div>
-              <div class="fact"><dt>会议等级</dt><dd>国家级</dd></div>
-              <div class="fact"><dt>认定依据</dt><dd>主办为中国林学会会议系统中的学术会议，中国林学会是中国科协主管的国家一级学会</dd></div>
-              <div class="fact"><dt>原文链接</dt><dd><a class="ext" href="https://meeting.csf.org.cn/Special/Index/index/meetingid/154.do" target="_blank" rel="noopener">学会会议系统</a></dd></div>
-            </dl>
-          </div>
-        </details>
+  <section class="group" id="group-past" aria-labelledby="t-past" hidden>
+    <div class="group-heading"><h2 class="group-title" id="t-past">已召开</h2><span class="group-count"><span class="n">0</span> 场</span></div>
   </section>
   <section class="schedule" id="schedule-view" hidden aria-label="会议日程"></section>
 </main></main>
@@ -1213,8 +575,8 @@
   <button type="button" id="empty-reset">清除全部筛选</button>
 </div>
 <footer class="site-footer">
-  <div class="wrap"><span class="footer-brand">地学会讯</span><p>信息整理于 2026-11-25 · 部分会议在 2027 年举办</p><p class="footer-note">点击会议可查看详情与原文链接</p></div>
+  <div class="wrap"><span class="footer-brand">地学会讯</span><p>信息整理于 2026-12-09 · 只收录当天仍未结束的会议</p><p class="footer-note">点击会议可查看详情与原文链接</p></div>
 </footer>
-<script src="app.js?v=20261205"></script>
+<script src="app.js?v=20261209"></script>
 </body>
 </html>
