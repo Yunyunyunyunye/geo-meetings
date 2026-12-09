@@ -229,6 +229,26 @@
     return startKeyOf(start) < todayKey;
   }
 
+  /* 结束满 15 天后撤下：不依赖下次抓取，打开页面时用本地日期计算 */
+  var EXPIRE_DAYS = 15;
+
+  function addDays(date, days) {
+    var next = new Date(date.y, date.m - 1, date.d);
+    next.setDate(next.getDate() + days);
+    return { y: next.getFullYear(), m: next.getMonth() + 1, d: next.getDate() };
+  }
+
+  function isExpired(end, todayKey) {
+    if (!end) return false;
+    return dateKeyOf(addDays(end, EXPIRE_DAYS)) < todayKey;
+  }
+
+  function removeExpired(item) {
+    var index = dataByGroup.upcoming.indexOf(item);
+    if (index !== -1) dataByGroup.upcoming.splice(index, 1);
+    if (item.el && item.el.parentNode) item.el.parentNode.removeChild(item.el);
+  }
+
   function dateLabel(start) {
     var weekday = '日一二三四五六'.charAt(new Date(start.y, start.m - 1, start.d).getDay());
     var prefix = start.y === 2026 ? '' : start.y + '年';
@@ -271,7 +291,13 @@
     restoreList(); /* 先把卡片放回各分组，保证后续迁移与排序都在列表布局下进行 */
     var ongoingItems = [];
     var endedItems = [];
-    dataByGroup.upcoming.forEach(function (item) {
+    var expiredItems = [];
+    dataByGroup.upcoming.slice().forEach(function (item) {
+      if (isExpired(item.end, TODAY_KEY)) {
+        expiredItems.push(item);
+        removeExpired(item);
+        return;
+      }
       var home; /* 本轮应属分组 */
       if (isOngoing(item.start, item.end, TODAY_KEY)) {
         setStatusTag(item, '进行中', 'tag-ongoing');
